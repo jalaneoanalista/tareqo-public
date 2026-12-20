@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-MZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfbfd">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex">
+  <!-- O URL traz um código de uso único: não o enviar a outros sites. -->
+  <meta name="referrer" content="no-referrer">
+  <title>Tareqo</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/Inter-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <style>
+    @font-face{font-family:Inter;src:url('/assets/Inter-Variable.ttf') format('truetype');font-weight:100 900;font-display:swap}
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;display:flex;flex-direction:column;background:#fbfbfd;color:#1d1f24;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    :focus-visible{outline:2px solid #2f6bff;outline-offset:3px;border-radius:8px}
+    header{padding:22px 24px}
+    .brand{display:inline-flex;align-items:center;gap:9px}
+    .brand span{font-size:12px;font-weight:650;letter-spacing:.22em;color:#0a0e15}
+    main{flex:1;display:grid;place-items:center;padding:24px 20px 64px}
+    .card{width:min(460px,100%);padding:44px 36px 36px;border-radius:28px;background:#fff;box-shadow:0 0 0 1px rgb(10 14 21 / 8%),0 40px 80px -48px rgb(10 14 21 / 30%);text-align:center}
+    .icon{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 22px;border-radius:50%}
+    .icon svg{width:30px;height:30px;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    .ok{background:rgb(31 122 77 / 10%)}.ok svg{stroke:#1f7a4d}
+    .info{background:#f2f3f6}.info svg{stroke:#0a0e15}
+    .err{background:rgb(180 35 24 / 9%)}.err svg{stroke:#b42318}
+    h1{margin:0;font-size:28px;font-weight:680;line-height:1.15;letter-spacing:-.035em;color:#0a0e15}
+    p{margin:12px 0 0;color:#4b4f58}
+    .actions{display:grid;gap:10px;margin-top:30px}
+    .btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:12px 22px;border-radius:999px;font-size:16px;font-weight:580;letter-spacing:-.01em;transition:background-color .2s}
+    .btn-ink{background:#0a0e15;color:#fff}.btn-ink:hover{background:#262b35}
+    .btn-soft{background:#f2f3f6;color:#0a0e15}.btn-soft:hover{background:#e7e9ee}
+    .hint{margin-top:22px;color:#86868b;font-size:13px;line-height:1.5}
+    .hint a{text-decoration:underline;text-underline-offset:2px}
+    footer{padding:20px;color:#86868b;font-size:12px;text-align:center}
+    footer a{margin:0 8px}
+    [hidden]{display:none!important}
+  </style>
+</head>
+<body>
+  <header><a class="brand" href="/"><img src="/assets/tq.svg" width="26" height="26" alt=""><span>TAREQO</span></a></header>
+
+  <main>
+    <section class="card" aria-live="polite">
+      <div class="icon ok" id="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" id="icon-ok"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+        <svg viewBox="0 0 24 24" id="icon-info" hidden><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"/></svg>
+        <svg viewBox="0 0 24 24" id="icon-err" hidden><path d="M12 8v5M12 16.5h.01M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+      </div>
+      <h1 id="title">E-mail confirmado</h1>
+      <p id="text">A sua conta Tareqo está activa. Volte à aplicação e entre com o seu e-mail e palavra-passe.</p>
+
+      <div class="actions">
+        <a class="btn btn-ink" id="open-app" href="tareqo://callback">Abrir a aplicação Tareqo</a>
+        <a class="btn btn-soft" id="open-web" href="https://app.tareqo.com/">Entrar no Tareqo Web</a>
+      </div>
+
+      <p class="hint" id="hint">Ainda não tem a aplicação? <a href="/downloads.html">Descarregar para Android ou Windows</a>.</p>
+    </section>
+  </main>
+
+  <footer><a href="/">tareqo.com</a>·<a href="/privacidade.html">Privacidade</a></footer>
+
+  <script>
+    (() => {
+      const q = new URLSearchParams(location.search);
+      // Erros do Supabase chegam na query (PKCE) ou no fragmento (#error=…).
+      const h = new URLSearchParams(location.hash.replace(/^#/, ''));
+      const get = (k) => q.get(k) || h.get(k) || '';
+
+      const flow = get('fluxo');
+      const code = q.get('code') || '';
+      const errorCode = get('error_code');
+      const error = get('error') || errorCode;
+
+      const $ = (id) => document.getElementById(id);
+      const show = (kind) => {
+        $('icon').className = `icon ${kind}`;
+        ['ok', 'info', 'err'].forEach((k) => $(`icon-${k}`).toggleAttribute('hidden', k !== kind));
+      };
+
+      // O código de uso único segue para a app (que guarda o verifier PKCE).
+      if (code) {
+        const params = new URLSearchParams({ code });
+        if (flow) params.set('fluxo', flow);
+        $('open-app').href = `tareqo://callback?${params}`;
+      }
+
+      if (error) {
+        show('err');
+        const expired = /expired|otp_expired|invalid/i.test(`${errorCode} ${get('error_description')}`);
+        $('title').textContent = expired ? 'Este link já não é válido' : 'Não foi possível concluir';
+        $('text').textContent = expired
+          ? 'Os links do Tareqo só funcionam uma vez e expiram passado algum tempo. Abra a aplicação e peça um novo e-mail.'
+          : 'Algo correu mal ao abrir este link. Abra a aplicação e tente outra vez; se o problema continuar, fale connosco.';
+        $('open-app').textContent = 'Abrir a aplicação Tareqo';
+        $('hint').innerHTML = 'Precisa de ajuda? <a href="https://wa.me/258846606062" target="_blank" rel="noopener noreferrer">Fale connosco pelo WhatsApp</a>.';
+      } else if (flow === 'recuperar') {
+        show('info');
+        $('title').textContent = 'Redefinir a palavra-passe';
+        $('text').textContent = 'Abra a aplicação Tareqo neste aparelho para escolher uma nova palavra-passe. Use o mesmo telemóvel ou computador onde fez o pedido.';
+        $('open-web').hidden = true;
+        $('hint').innerHTML = 'No computador, peça a recuperação em <a href="https://app.tareqo.com/">app.tareqo.com</a> e abra o novo e-mail no mesmo navegador.';
+      }
+
+      // Tira o código da barra de endereço (e do histórico) depois de o ler.
+      if (code || error) history.replaceState(null, '', location.pathname + (flow ? `?fluxo=${encodeURIComponent(flow)}` : ''));
+    })();
+  </script>
+</body>
+</html>
