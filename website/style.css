@@ -2,7 +2,7 @@
    Fotografia real e ecrãs reais da aplicação como protagonistas; tipografia
    grande, muito espaço e cor contida (tinta da marca #0A0E15 nos CTAs). */
 
-@font-face{font-family:Inter;src:url('assets/Inter-Variable.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url('assets/Inter-Variable-latin.woff2') format('woff2'),url('assets/Inter-Variable.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
 
 :root{
   --ink:#0a0e15;
@@ -27,7 +27,8 @@ h1,h2,h3,p,figure,ul,ol,dl,dd{margin:0}
 ul,ol{padding:0;list-style:none}
 img,video{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid #2f6bff;outline-offset:3px;border-radius:6px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+.final :focus-visible,.btn-ink:focus-visible{outline-color:#fff;box-shadow:0 0 0 5px var(--ink)}
 ::selection{background:#dde6ff}
 .wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
@@ -261,4 +262,11 @@ a.plat:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--line),0 24px 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
+}
+
+/* Reduzir movimento: sem transições nem entradas animadas. O vídeo em
+   autoplay é pausado no script (fica o primeiro fotograma). */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  a.plat:hover{transform:none}
 }
