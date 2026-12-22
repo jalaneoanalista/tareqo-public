@@ -9,6 +9,6 @@ This repository holds the public-facing assets for Tareqo:
 Application source code lives in the private `Tareqo` repository. Releases and the web build are published here automatically by its CI.
 
 Download links:
-- Android: https://github.com/tareqotechnologies/tareqo-public/releases/latest/download/tareqo-android.apk
-- Windows: https://github.com/tareqotechnologies/tareqo-public/releases/latest/download/TAREQO_SETUP.exe
+- Android: https://github.com/jalaneoanalista/tareqo-public/releases/latest/download/tareqo-android.apk
+- Windows: https://github.com/jalaneoanalista/tareqo-public/releases/latest/download/TAREQO_SETUP.exe
 - Web app: https://app.tareqo.com/

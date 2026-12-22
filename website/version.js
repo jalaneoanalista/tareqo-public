@@ -20,7 +20,7 @@
   // release ainda está a ser publicada pelo CI.
   const bundled = parse(versionLabels[0].textContent);
 
-  fetch('https://api.github.com/repos/tareqotechnologies/tareqo-public/releases/latest', {
+  fetch('https://api.github.com/repos/jalaneoanalista/tareqo-public/releases/latest', {
     headers: { Accept: 'application/vnd.github+json' },
     cache: 'no-store',
   })

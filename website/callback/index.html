@@ -84,11 +84,17 @@
       };
 
       // O código de uso único segue para a app (que guarda o verifier PKCE).
-      if (code) {
-        const params = new URLSearchParams({ code });
-        if (flow) params.set('fluxo', flow);
-        $('open-app').href = `tareqo://callback?${params}`;
-      }
+      const params = new URLSearchParams();
+      if (code) params.set('code', code);
+      if (flow) params.set('fluxo', flow);
+      const query = params.toString() ? `?${params}` : '';
+      // Android: `intent://` é o caminho fiável no Chrome e nos navegadores
+      // embutidos dos clientes de e-mail (o `tareqo://` às vezes não faz
+      // nada). Sem a app instalada, o Chrome abre os downloads.
+      const fallback = encodeURIComponent(`${location.origin}/downloads.html`);
+      $('open-app').href = /Android/i.test(navigator.userAgent)
+        ? `intent://callback${query}#Intent;scheme=tareqo;S.browser_fallback_url=${fallback};end`
+        : `tareqo://callback${query}`;
 
       if (error) {
         show('err');
