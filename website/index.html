@@ -39,6 +39,7 @@
       <nav class="nav-links" aria-label="Navegação principal">
         <a href="#funcionalidades">Funcionalidades</a>
         <a href="#comecar">Como começar</a>
+        <a class="nav-keep" href="#precos">Preços</a>
         <a href="#duvidas">Dúvidas</a>
         <a href="downloads.html">Descarregar</a>
       </nav>
@@ -237,9 +238,9 @@
         <h2 id="extras-title" class="display display-sm">Também incluído.</h2>
         <dl class="extras-list">
           <div><dt>Clientes</dt><dd>Contactos ligados ao fiado, para ver quanto cada um deve.</dd></div>
-          <div><dt>Várias lojas <span class="tag">Extra</span></dt><dd>Cada loja com o seu stock, vendas e caixa, e transferências de stock entre elas.</dd></div>
+          <div><dt>Várias lojas</dt><dd>Cada loja com o seu stock, vendas e caixa, a partir do plano Profissional.</dd></div>
           <div><dt>Língua e moeda</dt><dd>Português, inglês ou francês. Metical, dólar, euro ou real.</dd></div>
-          <div><dt>Mais quando precisar <span class="tag">Extra</span></dt><dd>Factura personalizada, cotações, relatórios avançados, assiduidade, comissões e metas da equipa.</dd></div>
+          <div><dt>Mais quando precisar <span class="tag">Extra</span></dt><dd>Factura personalizada, cotações, relatórios avançados, transferências entre lojas e metas da equipa.</dd></div>
         </dl>
       </div>
     </section>
@@ -275,6 +276,65 @@
       </div>
     </section>
 
+    <!-- Preços: os mesmos planos da aplicação (Admin → Planos). Mudar nos dois sítios. -->
+    <section class="section pricing" id="precos" aria-labelledby="precos-title">
+      <div class="wrap">
+        <p class="kicker">Preços</p>
+        <h2 id="precos-title" class="display display-sm">Um preço por mês, conforme o tamanho do negócio.</h2>
+        <p class="section-sub">Comece com 14 dias grátis. Só paga se quiser continuar.</p>
+        <div class="plans">
+          <article class="plan reveal" aria-labelledby="plano-essencial">
+            <h3 id="plano-essencial">Essencial</h3>
+            <p class="plan-who">Para uma loja, banca ou mercearia.</p>
+            <p class="plan-price"><strong>500</strong> <span>MZN por mês</span></p>
+            <ul class="ticks">
+              <li>1 loja</li>
+              <li>Até 3 funcionários</li>
+              <li>Cerca de 17 MZN por dia</li>
+            </ul>
+            <a class="btn btn-ink" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Experimentar 14 dias grátis<span class="sr-only">, plano Essencial (abre o Tareqo Web numa nova janela)</span></a>
+          </article>
+          <article class="plan plan-main reveal" aria-labelledby="plano-profissional">
+            <h3 id="plano-profissional">Profissional</h3>
+            <p class="plan-who">Para quem tem várias lojas.</p>
+            <p class="plan-price"><strong>1.000</strong> <span>MZN por mês</span></p>
+            <ul class="ticks">
+              <li>Até 3 lojas</li>
+              <li>Até 10 funcionários</li>
+              <li>Stock, vendas e caixa separados por loja</li>
+            </ul>
+            <a class="btn btn-light" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Experimentar 14 dias grátis<span class="sr-only">, plano Profissional (abre o Tareqo Web numa nova janela)</span></a>
+          </article>
+          <article class="plan reveal" aria-labelledby="plano-empresa">
+            <h3 id="plano-empresa">Empresa</h3>
+            <p class="plan-who">Para redes de lojas e equipas grandes.</p>
+            <p class="plan-price"><strong>2.000</strong> <span>MZN por mês</span></p>
+            <ul class="ticks">
+              <li>Até 10 lojas</li>
+              <li>Até 50 funcionários</li>
+              <li>Stock, vendas e caixa separados por loja</li>
+            </ul>
+            <a class="btn btn-ink" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Experimentar 14 dias grátis<span class="sr-only">, plano Empresa (abre o Tareqo Web numa nova janela)</span></a>
+          </article>
+        </div>
+        <p class="plans-all"><strong>Em todos os planos:</strong> vendas, stock, fiado, caixa, clientes e relatórios, no Android, no Windows e na Web.</p>
+        <details class="addons">
+          <summary>Extras opcionais, a partir de 250 MZN por mês</summary>
+          <dl>
+            <div><dt>Cotações e orçamentos</dt><dd>250 MZN</dd></div>
+            <div><dt>Factura personalizada</dt><dd>300 MZN</dd></div>
+            <div><dt>Relatórios avançados</dt><dd>350 MZN</dd></div>
+            <div><dt>Assiduidade, comissões e metas da equipa</dt><dd>400 MZN</dd></div>
+            <div><dt>Transferências de stock entre lojas</dt><dd>500 MZN</dd></div>
+          </dl>
+          <p>Preços por mês, somados ao plano. Junte só o que precisar.</p>
+        </details>
+        <div class="cta-row cta-center">
+          <a class="link-arrow whatsapp-link" data-message="sales" href="#demonstracao" target="_blank" rel="noopener noreferrer">Não sabe qual escolher? Fale connosco <span aria-hidden="true">›</span><span class="sr-only"> (abre o WhatsApp numa nova janela)</span></a>
+        </div>
+      </div>
+    </section>
+
     <!-- Plataformas -->
     <section class="section platforms" id="plataformas" aria-labelledby="plat-title">
       <div class="wrap">
@@ -296,7 +356,7 @@
         <div class="faq-list">
           <details><summary>Funciona sem internet?</summary><p>Nas aplicações para Android e Windows, sim: vendas, movimentos e fiado feitos sem rede ficam guardados no aparelho e são enviados quando a ligação volta. A versão Web precisa de internet.</p></details>
           <details><summary>O Tareqo confirma pagamentos M-Pesa ou e-Mola sozinho?</summary><p>Ainda não. Pode registar vendas com esses métodos, mas a confirmação automática dos pagamentos móveis não está disponível.</p></details>
-          <details><summary>Quanto custa?</summary><p>Depende do número de lojas e de funcionários. Fale connosco pelo WhatsApp e dizemos o preço para o seu caso.</p></details>
+          <details><summary>Quanto custa?</summary><p>A partir de 500 MZN por mês, para uma loja e até 3 funcionários. Com 3 lojas são 1.000 MZN, e com 10 lojas 2.000 MZN. Veja os <a href="#precos">planos e extras</a>.</p></details>
           <details><summary>Como funciona o teste grátis?</summary><p>Crie a conta e registe o negócio: entra logo, sem esperar aprovação, com 14 dias para usar à vontade. No fim, contrata o plano no próprio Tareqo (Lojas → Contratar plano) e confirmamos a activação depois do pagamento. O que registou durante o teste fica guardado.</p></details>
           <details><summary>Posso usar no telemóvel e no computador ao mesmo tempo?</summary><p>Sim. A mesma conta funciona no Android, no Windows e no navegador, e cada funcionário entra com o seu próprio acesso.</p></details>
           <details><summary>Os meus dados ficam seguros?</summary><p>Cada loja só vê os seus próprios dados, a ligação é cifrada e não vendemos nem usamos os dados do seu negócio para publicidade. Os detalhes estão na <a href="privacidade.html">política de privacidade</a>.</p></details>
@@ -321,7 +381,7 @@
   <footer class="footer">
     <div class="wrap footer-inner">
       <a class="brand" href="#inicio"><img src="assets/tq.svg" width="22" height="22" alt=""><span>TAREQO</span></a>
-      <nav aria-label="Rodapé"><a href="#funcionalidades">Funcionalidades</a><a href="downloads.html">Downloads</a><a href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Tareqo Web</a><a class="whatsapp-link" data-message="support" href="#demonstracao" target="_blank" rel="noopener noreferrer">Apoio</a><a href="privacidade.html">Privacidade</a></nav>
+      <nav aria-label="Rodapé"><a href="#funcionalidades">Funcionalidades</a><a href="#precos">Preços</a><a href="downloads.html">Downloads</a><a href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Tareqo Web</a><a class="whatsapp-link" data-message="support" href="#demonstracao" target="_blank" rel="noopener noreferrer">Apoio</a><a href="privacidade.html">Privacidade</a></nav>
       <p>Gestão simples para negócios em Moçambique.</p>
       <details class="credits">
         <summary>Créditos das fotografias</summary>
