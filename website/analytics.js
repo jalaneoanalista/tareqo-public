@@ -26,9 +26,9 @@
       return;
     }
 
-    if (href.includes('tareqo-android.apk')) {
+    if (href.startsWith('/baixar/android')) {
       track('trackCustom', 'Download', { platform: 'android' });
-    } else if (href.includes('TAREQO_SETUP.exe')) {
+    } else if (href.startsWith('/baixar/windows')) {
       track('trackCustom', 'Download', { platform: 'windows' });
     } else if (href.includes('app.tareqo.com')) {
       track('trackCustom', 'OpenWebApp');

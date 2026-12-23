@@ -1,5 +1,17 @@
 {
   "installCommand": "true",
   "buildCommand": "echo 'Publishing the TAREQO static landing page'",
-  "outputDirectory": "website"
+  "outputDirectory": "website",
+  "redirects": [
+    {
+      "source": "/baixar/android",
+      "destination": "https://github.com/jalaneoanalista/tareqo-public/releases/latest/download/tareqo-android.apk",
+      "statusCode": 302
+    },
+    {
+      "source": "/baixar/windows",
+      "destination": "https://github.com/jalaneoanalista/tareqo-public/releases/latest/download/TAREQO_SETUP.exe",
+      "statusCode": 302
+    }
+  ]
 }
