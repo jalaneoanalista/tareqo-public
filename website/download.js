@@ -3,8 +3,8 @@
 // aviso confirma o clique e diz onde ver o progresso e o que fazer no fim.
 (() => {
   const TEXT = {
-    android: ['O download para Android está a começar', 'São cerca de 99 MB. Veja o progresso nas notificações do telemóvel. No fim, abra o ficheiro e toque em Instalar ou Actualizar.'],
-    windows: ['O download para Windows está a começar', 'São cerca de 15 MB. Veja o progresso nos downloads do navegador. No fim, abra o ficheiro TAREQO_SETUP.exe.'],
+    android: ['O download para Android está a começar', 'São cerca de 103 MB. Veja o progresso nas notificações do telemóvel. No fim, abra o ficheiro e toque em Instalar ou Actualizar.'],
+    windows: ['O download para Windows está a começar', 'São cerca de 18 MB. Veja o progresso nos downloads do navegador. No fim, abra o ficheiro TAREQO_SETUP.exe.'],
   };
   const style = document.createElement('style');
   style.textContent = `
