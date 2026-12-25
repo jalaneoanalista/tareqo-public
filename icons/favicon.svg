@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2521" />
+      <stop offset="1" stop-color="#171310" />
+    </linearGradient>
+  </defs>
+  <!-- Tile: warm ink, square with softened corners. -->
+  <rect width="512" height="512" rx="112" fill="url(#tile)" />
+  <!-- Q ring -->
+  <rect x="86" y="86" width="340" height="340" rx="104" fill="none" stroke="#FFFDF8" stroke-width="46" />
+  <!-- Q tail, merging with the ring at the lower right -->
+  <path d="M348 352 L416 420" stroke="#FFFDF8" stroke-width="46" stroke-linecap="round" />
+  <!-- T, seated inside the Q -->
+  <path d="M170 191 H342" stroke="#FFFDF8" stroke-width="46" stroke-linecap="round" />
+  <path d="M256 191 V374" stroke="#FFFDF8" stroke-width="46" stroke-linecap="round" />
+</svg>
