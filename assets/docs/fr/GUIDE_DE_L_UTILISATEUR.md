@@ -20,7 +20,7 @@ Un guide simple et complet pour utiliser votre système de gestion au quotidien 
 
 Si la vérification en deux étapes est activée pour votre compte, après le mot de passe l'app demande le **code de votre application authenticatrice** (ex. : Google Authenticator). Saisissez le code à 6 chiffres pour vous connecter.
 
-- Pour activer ou gérer la 2FA : **Menu → Sécurité → Authentification à Deux Facteurs**. Conservez la clé de secours affichée lors de la configuration — elle permet de vous connecter si vous perdez votre téléphone.
+- Pour activer ou gérer la 2FA : **Plus → Sécurité → Authentification à Deux Facteurs**. Conservez la clé de secours affichée lors de la configuration — elle permet de vous connecter si vous perdez votre téléphone.
 - En mode SaaS, le propriétaire peut **exiger** la 2FA pour les opérations d'argent : **Magasins → Réglages**.
 
 ---
@@ -42,11 +42,23 @@ L'écran d'accueil affiche le résumé de votre entreprise **dans le magasin act
 
 ### Actions rapides
 
-Le bouton **+** (coin de l'écran) ouvre le menu d'actions : **Nouvelle vente**, **Enregistrer une dépense**, **Ajouter un produit**, **Ajouter un client** et **Enregistrer un crédit**.
+Le bouton **Vendre**, au centre de la barre, ouvre la vente depuis n'importe quel écran. L'**Accueil** a des boutons pour **Dépense**, **Produit**, **Client** et **Crédit**. Sur les autres écrans, le **+** crée un élément de cet écran.
+
+Quand quelque chose attend, l'Accueil affiche **À faire aujourd'hui** : caisse restée ouverte, crédits en retard et produits à réapprovisionner. Touchez la ligne pour vous en occuper.
+
+Pour aller plus vite, faites glisser un crédit vers la gauche pour l'encaisser, ou un produit presque épuisé pour le réapprovisionner.
 
 ### Navigation
 
-La barre inférieure compte 4 onglets : **Accueil**, **Ventes**, **Portefeuille** et **Menu**. Sur les grands écrans (tablette/desktop) la navigation devient un rail latéral. Les modules **Produits**, **Crédit** et **Clients** se trouvent dans le **Menu** (l'onglet reste surligné quand vous les ouvrez). Les Achats et les Rapports s'ouvrent depuis le Menu — **propriétaire/gérant** uniquement.
+La barre contient **Accueil**, **Ventes**, **Vendre**, **Produits** et **Plus**. Sur les grands écrans, elle passe sur le côté. **Plus** regroupe le reste (Argent, Magasin, Gestion et App), avec une recherche. Les **Finances** s'y trouvent, ainsi que sur la carte **Caisse** de l'Accueil. Achats, Stock et Rapports sont réservés au **propriétaire/gérant**.
+
+### Rappels et raccourcis sur le téléphone
+
+Dans **Plus > Rappels**, choisissez l'heure à laquelle le téléphone signale les crédits qui arrivent à échéance ce jour-là et la caisse restée ouverte. Cela marche avec l'app fermée, et les rappels n'affichent ni noms ni montants. Ils montrent ce que l'app savait à sa dernière ouverture.
+
+Sur l'écran du téléphone, maintenez l'icône TAREQO pour aller directement à **Vendre**, **Scanner un code** ou **Dépense**.
+
+Quand une nouvelle version existe, un bandeau apparaît en haut. Touchez **Mettre à jour** pour la télécharger.
 
 ### Sur ordinateur (Windows et Web)
 
@@ -64,7 +76,7 @@ La barre inférieure compte 4 onglets : **Accueil**, **Ventes**, **Portefeuille*
 Le système peut avoir **plusieurs magasins** (ex. : Magasin central, Magasin du quartier). Chaque magasin a **son propre stock, ses ventes et sa caisse**.
 
 - **Changement rapide :** touchez la **pilule avec le nom du magasin** en haut de l'Accueil (et sur les barres de Produits, Ventes, Portefeuille et Clients) et choisissez le magasin — tout affiche ses données immédiatement.
-- Vous pouvez aussi changer dans **Menu → Magasins → onglet Réglages → section « Magasin actif »**.
+- Vous pouvez aussi changer dans **Plus → Magasins → onglet Réglages → section « Magasin actif »**.
 
 > Avec un seul magasin, le sélecteur n'apparaît pas — il n'y a rien à choisir.
 
@@ -74,7 +86,7 @@ Le système peut avoir **plusieurs magasins** (ex. : Magasin central, Magasin du
 
 ### Enregistrer un produit
 
-1. Ouvrez **Menu → Produits** → touchez **Nouveau produit**.
+1. Ouvrez **Produits** → touchez **Nouveau produit**.
 2. Renseignez le **nom** et, si vous voulez, la **description**.
 3. Indiquez le prix d'**achat** et le prix de **vente**.
 4. **Quantité en stock** : indiquez combien d'unités vous avez (ex. : `50`).
@@ -99,7 +111,7 @@ Le système peut avoir **plusieurs magasins** (ex. : Magasin central, Magasin du
 
 ### Suivre le stock — propriétaire/gérant
 
-Dans **Menu → Stock** :
+Dans **Plus → Stock** :
 
 - **À réapprovisionner** : produits sous leur minimum. De là, vous ouvrez un achat déjà rempli.
 - **Mouvements** : chaque entrée et sortie, avec son auteur et son motif.
@@ -110,7 +122,7 @@ Dans **Menu → Stock** :
 
 ## 5. Ventes (PDV)
 
-1. Touchez **Nouvelle vente** (onglet **Ventes** ou le menu **+**).
+1. Touchez **Nouvelle vente** (ou **Vendre**, au centre de la barre).
 2. Recherchez le produit ou **passez le code-barres** (caméra ou balance étiqueteuse).
 3. Ajustez la **quantité** (les produits au poids acceptent les décimales : `1,75`).
 4. Choisissez le **moyen de paiement** : Espèces, Carte de débit, Carte de crédit, M-Pesa, E-Mola ou Virement.
@@ -119,10 +131,14 @@ Dans **Menu → Stock** :
 Sur le même écran, vous pouvez aussi :
 
 - **Remise** : en montant ou en pourcentage. Le propriétaire fixe le maximum accordé par les employés (10 % au départ).
+- **Plusieurs articles avec la caméra** : la caméra reste ouverte ; passez les codes l'un après l'autre, puis touchez le bouton du bas pour terminer.
+- **Revoir la vente** : touchez le total, en bas, pour changer les quantités ou retirer des articles.
 - **Diviser ou crédit** : une partie en espèces, une partie en M-Pesa, ou laisser le reste à crédit au nom d'un client.
 - **Mettre en attente** : garde une vente inachevée pour servir quelqu'un d'autre. Elle reste sur cet appareil.
 
 > ✓ Le stock est déduit automatiquement — **d'abord le lot le plus ancien** (FIFO), pour que rien n'expire en rayon.
+
+Pour retrouver une vente, saisissez dans **Ventes** le numéro, le produit, le paiement ou le nom du client. Le nom figure sur les ventes à crédit et sur celles issues d'un devis.
 
 ### Reçu et partage
 
@@ -131,7 +147,7 @@ Sur le même écran, vous pouvez aussi :
 
 ### Imprimer les reçus
 
-1. Ouvrez **Menu → Imprimante** et choisissez la connexion et la largeur du papier (58 ou 80 mm).
+1. Ouvrez **Plus → Imprimante** et choisissez la connexion et la largeur du papier (58 ou 80 mm).
 2. Touchez **Imprimer un test**. Si les accents sortent mal, activez **Imprimer sans accents**.
 3. Si vous le souhaitez, activez **Imprimer après chaque vente** et **Ouvrir le tiroir-caisse**.
 
@@ -164,8 +180,8 @@ Si une vente a été faite par erreur :
 
 ## 6. Achats (entrée de marchandise) — propriétaire/gérant
 
-1. Ouvrez **Menu → Achats** → touchez **Nouvel achat**.
-2. Indiquez le **fournisseur** — ceux déjà utilisés sont proposés ; les contacts sont dans **Menu → Fournisseurs**.
+1. Ouvrez **Plus → Achats** → touchez **Nouvel achat**.
+2. Indiquez le **fournisseur** — ceux déjà utilisés sont proposés ; les contacts sont dans **Plus → Fournisseurs**.
 3. Ajoutez les produits achetés et les quantités.
 4. **Péremption (facultatif)** : pour les produits périssables, choisissez la date du lot.
 5. Choisissez comment vous avez payé. Si c'est **à crédit**, la dette envers le fournisseur est enregistrée.
@@ -175,8 +191,8 @@ Si une vente a été faite par erreur :
 
 ## 7. Clients et Crédit (fiado)
 
-- **Clients** : enregistrez vos clients avec nom, téléphone et e-mail (**Menu → Clients**).
-- **Enregistrer un crédit** : quand un client emporte de la marchandise à payer plus tard, enregistrez le montant et l'échéance (menu **+** → **Enregistrer un crédit**).
+- **Clients** : enregistrez vos clients avec nom, téléphone et e-mail (**Plus → Clients**).
+- **Enregistrer un crédit** : quand un client emporte de la marchandise à payer plus tard, enregistrez le montant et l'échéance (**Accueil → Crédit**).
 - Dans l'onglet **Portefeuille → Crédit** vous voyez :
   - **En attente** = qui doit encore (total à recevoir).
   - **Soldées** = l'historique de ceux qui ont déjà payé.
@@ -198,7 +214,7 @@ L'onglet **Portefeuille** affiche les mouvements d'argent : **entrées**, **sort
 
 ### Caisse : ouvrir, mouvementer et fermer
 
-Chaque personne a **sa propre caisse** dans chaque magasin (**Menu → Caisse**, ou la carte de l'Accueil).
+Chaque personne a **sa propre caisse** dans chaque magasin (**Plus → Caisse**, ou la carte de l'Accueil).
 
 1. **Ouvrir la caisse** : comptez la monnaie de départ et saisissez-la dans **Fonds de caisse**.
 2. Pendant la journée : **Apport** quand vous mettez de l'argent dans le tiroir, **Retrait** quand vous en prenez. Ils ne comptent ni comme vente ni comme dépense.
@@ -217,7 +233,7 @@ Dans le **Portefeuille**, touchez **Clôture de caisse**. Elle réunit les caiss
 
 ## 9. Rapports — propriétaire/gérant
 
-Ouvrez **Menu → Rapports** et consultez les performances de l'entreprise :
+Ouvrez **Plus → Rapports** et consultez les performances de l'entreprise :
 
 - **Chiffre d'affaires** (combien vendu sur la période)
 - **Bénéfice brut** et **marge**
@@ -234,7 +250,7 @@ Touchez **Exporter** → choisissez **Exporter en CSV** ou **Exporter en PDF**. 
 
 ## 10. Magasins et Employés (propriétaire)
 
-Ouvrez **Menu → Magasins** — 4 onglets :
+Ouvrez **Plus → Magasins** — 4 onglets :
 
 - **Magasins** : enregistrez vos magasins. Chaque magasin a son propre stock et sa propre caisse. Sur la fiche du magasin, indiquez le NUIT, le téléphone et le message en bas du reçu.
 - **Employés** : créez des comptes pour ceux qui travaillent avec vous et choisissez le poste :
@@ -254,7 +270,7 @@ Elle est désactivée au départ. Si votre entreprise facture la TVA, choisissez
 
 ## 11. Sécurité (tous les comptes)
 
-Dans **Menu → Sécurité** vous trouverez :
+Dans **Plus → Sécurité** vous trouverez :
 
 - **Authentification à Deux Facteurs** : activer/gérer le second facteur (app authenticatrice). Avec la 2FA active, la connexion et la confirmation des opérations d'argent demandent le code à 6 chiffres.
 - **Changer le mot de passe** : modifiez votre mot de passe (demande le mot de passe actuel pour confirmer).
@@ -264,7 +280,7 @@ Dans **Menu → Sécurité** vous trouverez :
 
 ## 12. Add-ons (propriétaire)
 
-Le **Menu → Add-ons** affiche les extras actifs de votre forfait (gérés par l'administrateur) :
+Le **Plus → Add-ons** affiche les extras actifs de votre forfait (gérés par l'administrateur) :
 
 - **Facture Personnalisée** : créez des factures aux couleurs de votre marque (logo, couleurs), numérotation automatique par magasin et envoi par **WhatsApp**.
 - **Devis** : créez des devis avec un modèle personnalisé et suivez l'état — **brouillon → envoyé → accepté/rejeté**. Export en PDF. **Faire la vente** ouvre le PDV déjà rempli avec le devis.
@@ -292,7 +308,7 @@ Si internet tombe au moment d'une vente, d'un achat, d'un crédit, d'un règleme
 - Attention : Surveillez les **alertes de péremption** chaque semaine — un produit périmé, c'est de la perte.
 - Les produits avec **photo** sont bien plus faciles à identifier au PDV.
 - L'app garde votre session en sécurité — vous ne vous connectez qu'une fois (et pouvez utiliser la biométrie pour déverrouiller).
-- Besoin de connexion pour vendre ? En mode en ligne oui — mais si la connexion tombe, la vente **n'est pas perdue** : elle va dans la file hors ligne (section 13) et monte toute seule.
+- Besoin de connexion pour vendre ? Seulement à la première connexion. Ensuite, l'app s'ouvre hors ligne avec les dernières données enregistrées (7 jours au plus) et les ventes attendent dans la file (section 13) jusqu'au retour de la connexion.
 
 ---
 
@@ -314,7 +330,7 @@ Pas pour longtemps : l'accès est **coupé immédiatement** quand le propriétai
 Ouvrez la vente → **Annuler la vente** (propriétaire/gérant uniquement). Le stock revient aux bons lots et la caisse est annulée. La vente reste dans l'historique marquée comme **Annulée**.
 
 **Mon stock ne correspond pas à ce que j'ai compté.**
-Vérifiez qu'il n'y a pas eu de ventes non annulées, d'achats ou d'ajustements manuels de stock lors de l'édition du produit. Consultez l'historique dans **Menu → Stock → Mouvements** et corrigez avec **Faire l’inventaire** (propriétaire/gérant).
+Vérifiez qu'il n'y a pas eu de ventes non annulées, d'achats ou d'ajustements manuels de stock lors de l'édition du produit. Consultez l'historique dans **Plus → Stock → Mouvements** et corrigez avec **Faire l’inventaire** (propriétaire/gérant).
 
 **La photo du produit n'apparaît pas.**
 La photo a peut-être mal été envoyée par manque de connexion au moment de l'enregistrement (le produit est quand même enregistré). Ouvrez le produit → **Modifier le produit** → ajoutez à nouveau la photo. Si le problème persiste, consultez le [Dépannage](DEPANNAGE.md).
@@ -323,7 +339,7 @@ La photo a peut-être mal été envoyée par manque de connexion au moment de l'
 Le montant attendu est le fonds de caisse, plus tout ce qui est entré en espèces (ventes, crédits encaissés, apports), moins ce qui est sorti en espèces (dépenses, achats, retours, retraits). Carte, M-Pesa, E-Mola et virement n'y figurent pas. Vérifiez que personne n'a pris d'argent sans enregistrer un retrait ou une dépense.
 
 **Puis-je avoir plusieurs magasins ?**
-Oui — le nombre de magasins dépend de votre **forfait** (voir **Menu → Magasins → Upgrades**). Chaque magasin a un stock, des ventes et une caisse séparés.
+Oui — le nombre de magasins dépend de votre **forfait** (voir **Plus → Magasins → Upgrades**). Chaque magasin a un stock, des ventes et une caisse séparés.
 
 **Les ventes annulées comptent-elles dans les rapports ?**
 Non. Les ventes annulées restent dans l'historique (audit), mais **sortent** du chiffre d'affaires, des KPI et du résumé du jour.
@@ -332,13 +348,13 @@ Non. Les ventes annulées restent dans l'historique (audit), mais **sortent** du
 Oui — **Exporter en CSV** ou **Exporter en PDF** sur l'écran Rapports, et partager par WhatsApp, e-mail, etc.
 
 **Que sont les Add-ons et comment en activer un ?**
-Les add-ons sont des extras de votre forfait (facture personnalisée, devis, rapports avancés, gestion des employés, transferts). Ils sont **activés par l'administrateur** — pour en demander, utilisez **Menu → Magasins → Upgrades**. Une fois actifs, ils apparaissent dans **Menu → Add-ons**.
+Les add-ons sont des extras de votre forfait (facture personnalisée, devis, rapports avancés, gestion des employés, transferts). Ils sont **activés par l'administrateur** — pour en demander, utilisez **Plus → Magasins → Upgrades**. Une fois actifs, ils apparaissent dans **Plus → Add-ons**.
 
 **L'app a changé de langue/devise tout d'un coup ?**
-La devise et la langue sont définies par le propriétaire dans **Menu → Magasins → Réglages** et valent pour toute l'entreprise, immédiatement. Si c'est changé, c'est qu'une modification a été faite dans les réglages — vous pouvez les re-modifier là.
+La devise et la langue sont définies par le propriétaire dans **Plus → Magasins → Réglages** et valent pour toute l'entreprise, immédiatement. Si c'est changé, c'est qu'une modification a été faite dans les réglages — vous pouvez les re-modifier là.
 
 **Comment la commission de l'employé est-elle calculée ?**
-Sur ses **ventes réelles** (ventes enregistrées avec le compte de l'employé actif), au taux défini par le propriétaire dans **Menu → Add-ons → Gestion des Employés** (500 points = 5 %).
+Sur ses **ventes réelles** (ventes enregistrées avec le compte de l'employé actif), au taux défini par le propriétaire dans **Plus → Add-ons → Gestion des Employés** (500 points = 5 %).
 
 ---
 

@@ -20,7 +20,7 @@ Um guia simples e completo para usar o seu sistema de gestão do dia a dia: stoc
 
 Se a verificação em duas etapas estiver activada para a sua conta, depois de digitar a senha o app pede o **código do aplicativo autenticador** (ex.: Google Authenticator). Digite o código de 6 dígitos para entrar.
 
-- Para activar ou gerir o 2FA: **Menu → Segurança → Autenticação em Dois Fatores**. Guarde a chave de reserva apresentada na configuração — ela permite entrar se você perder o telefone.
+- Para activar ou gerir o 2FA: **Mais → Segurança → Autenticação em Dois Fatores**. Guarde a chave de reserva apresentada na configuração — ela permite entrar se você perder o telefone.
 - No modo SaaS, o dono pode **exigir** o 2FA para operações de dinheiro: **Lojas → Ajustes**.
 
 ---
@@ -42,11 +42,23 @@ A tela inicial mostra o resumo do seu negócio **na loja activa**, com uma **pí
 
 ### Ações rápidas
 
-O botão **+** (canto da tela) abre o menu de ações: **Nova venda**, **Registar despesa**, **Adicionar produto**, **Adicionar cliente** e **Registar fiado**.
+O botão **Vender**, ao centro da barra, abre a venda a partir de qualquer ecrã. No **Início** há botões para **Despesa**, **Produto**, **Cliente** e **Fiado**. Nos outros ecrãs, o **+** cria algo desse ecrã.
+
+Quando há algo à espera, o Início mostra **Para fazer hoje**: caixa que ficou aberto, fiados atrasados e produtos a repor. Toque na linha para tratar do assunto.
+
+Para ir mais depressa, deslize um fiado para a esquerda para o receber, ou um produto em falta para o repor.
 
 ### Navegação
 
-A barra inferior tem 4 abas: **Início**, **Vendas**, **Carteira** e **Menu**. Em telas largas (tablet/desktop) a navegação vira um painel lateral. Os módulos **Produtos**, **Crédito** e **Clientes** ficam dentro do **Menu** (a aba continua a ser destacada quando você os abre). Compras e Relatórios abrem a partir do Menu — só para **dono/gerente**.
+A barra tem **Início**, **Vendas**, **Vender**, **Produtos** e **Mais**. Em ecrãs largos passa para o lado. O **Mais** junta o resto em grupos (Dinheiro, Loja, Gestão e App), com pesquisa. O **Financeiro** está lá e também no cartão **Caixa** do Início. Compras, Stock e Relatórios são só para **dono/gerente**.
+
+### Lembretes e atalhos no telemóvel
+
+Em **Mais > Lembretes** escolhe a hora a que o telemóvel avisa dos fiados que vencem nesse dia e do caixa que ficou aberto. Funciona com a app fechada, e os avisos não mostram nomes nem valores. Mostram o que a app sabia da última vez que a abriu.
+
+No ecrã do telemóvel, mantenha premido o ícone do TAREQO para ir directo a **Vender**, **Ler código** ou **Despesa**.
+
+Quando há uma versão nova, aparece uma faixa em cima. Toque em **Actualizar** para a descarregar.
 
 ### No computador (Windows e Web)
 
@@ -64,7 +76,7 @@ A barra inferior tem 4 abas: **Início**, **Vendas**, **Carteira** e **Menu**. E
 O sistema pode ter **várias lojas** (ex.: Loja Central, Loja do Bairro). Cada loja tem o **seu próprio stock, vendas e caixa**.
 
 - **Troca rápida:** toque na **pílula com o nome da loja** no topo do Início (e nos AppBars de Produtos, Vendas, Carteira e Clientes) e escolha a loja — tudo passa a mostrar os dados dela na hora.
-- Também é possível trocar em **Menu → Lojas → aba Ajustes → seção "Loja activa"**.
+- Também é possível trocar em **Mais → Lojas → aba Ajustes → seção "Loja activa"**.
 
 > Com apenas uma loja, o seletor não aparece — não há o que escolher.
 
@@ -74,7 +86,7 @@ O sistema pode ter **várias lojas** (ex.: Loja Central, Loja do Bairro). Cada l
 
 ### Cadastrar um produto
 
-1. Abra **Menu → Produtos** → toque em **Novo produto**.
+1. Abra **Produtos** → toque em **Novo produto**.
 2. Preencha o **nome** e, se quiser, a **descrição**.
 3. Informe o preço de **compra** e o preço de **venda**.
 4. **Quantidade em stock**: informe quantas unidades você tem (ex.: `50`).
@@ -99,7 +111,7 @@ O sistema pode ter **várias lojas** (ex.: Loja Central, Loja do Bairro). Cada l
 
 ### Controlar o stock — dono/gerente
 
-Em **Menu → Stock**:
+Em **Mais → Stock**:
 
 - **A repor**: produtos abaixo do mínimo. Dali abre uma compra já preenchida.
 - **Movimentos**: cada entrada e saída, com quem a fez e porquê.
@@ -110,8 +122,8 @@ Em **Menu → Stock**:
 
 ## 5. Vendas (balcão)
 
-1. Toque em **Nova venda** (aba **Vendas** ou no menu **+**).
-2. Busque o produto ou **passe o código de barras** (câmera ou balança etiquetadora).
+1. Toque em **Nova venda** (ou em **Vender**, no centro da barra).
+2. Busque o produto ou **passe o código de barras** (câmara ou balança etiquetadora).
 3. Ajuste a **quantidade** (produtos por peso aceitam decimais: `1,75`).
 4. Escolha a **forma de pagamento**: Dinheiro, Cartão de débito, Cartão de crédito, M-Pesa, E-Mola ou Transferência.
 5. Toque em **Confirmar venda**.
@@ -119,10 +131,14 @@ Em **Menu → Stock**:
 No mesmo ecrã pode ainda:
 
 - **Desconto**: em valor ou percentagem. O dono define o máximo que os funcionários podem dar (10% no início).
+- **Vários artigos com a câmara**: a câmara fica aberta; leia um código a seguir ao outro e toque em **Concluir**.
+- **Rever a venda**: toque no total, em baixo, para mudar quantidades ou retirar artigos.
 - **Dividir ou fiado**: parte em dinheiro, parte em M-Pesa, ou deixar o resto a fiado em nome de um cliente.
 - **Pôr em espera**: guarda a venda a meio para atender outra pessoa. Fica só neste aparelho.
 
 > ✓ O stock é abatido automaticamente — **primeiro o lote mais antigo** para nada vencer parado.
+
+Para achar uma venda antiga, escreva em **Vendas** o número, o produto, o pagamento ou o nome do cliente. O nome existe nas vendas a fiado e nas que vieram de uma cotação.
 
 ### Recibo e partilha
 
@@ -131,7 +147,7 @@ No mesmo ecrã pode ainda:
 
 ### Imprimir recibos
 
-1. Abra **Menu → Impressora** e escolha a ligação e a largura do papel (58 ou 80 mm).
+1. Abra **Mais → Impressora** e escolha a ligação e a largura do papel (58 ou 80 mm).
 2. Toque em **Imprimir teste**. Se os acentos saírem trocados, ligue **Imprimir sem acentos**.
 3. Se quiser, ligue **Imprimir depois de cada venda** e **Abrir a gaveta**.
 
@@ -164,8 +180,8 @@ Se uma venda foi feita por engano:
 
 ## 6. Compras (entrada de mercadoria) — dono/gerente
 
-1. Abra **Menu → Compras** → toque em **Nova compra**.
-2. Informe o **fornecedor** — os já usados aparecem como sugestão; os contactos ficam em **Menu → Fornecedores**.
+1. Abra **Mais → Compras** → toque em **Nova compra**.
+2. Informe o **fornecedor** — os já usados aparecem como sugestão; os contactos ficam em **Mais → Fornecedores**.
 3. Adicione os produtos comprados e as quantidades.
 4. **Validade (opcional)**: para produtos que vencem, escolha a data do lote.
 5. Escolha como pagou. Se for **a crédito**, fica registada a dívida ao fornecedor.
@@ -175,8 +191,8 @@ Se uma venda foi feita por engano:
 
 ## 7. Clientes e Fiado (Crédito)
 
-- **Clientes**: cadastre seus clientes com nome, telefone e e-mail (**Menu → Clientes**).
-- **Registar fiado**: quando um cliente leva mercadoria para pagar depois, registe o valor e o vencimento (menu **+** → **Registar fiado**).
+- **Clientes**: cadastre seus clientes com nome, telefone e e-mail (**Mais → Clientes**).
+- **Registar fiado**: quando um cliente leva mercadoria para pagar depois, registe o valor e o vencimento (**Início → Fiado**).
 - Na aba **Carteira → Crédito** você vê:
   - **Pendentes** = quem ainda deve (total a receber).
   - **Quitadas** = histórico de quem já pagou.
@@ -198,7 +214,7 @@ A aba **Carteira** mostra as movimentações de dinheiro: **entradas**, **saída
 
 ### Caixa: abrir, movimentar e fechar
 
-Cada pessoa tem o **seu caixa** em cada loja (**Menu → Caixa**, ou o cartão no Início).
+Cada pessoa tem o **seu caixa** em cada loja (**Mais → Caixa**, ou o cartão no Início).
 
 1. **Abrir caixa**: conte o troco com que começa e escreva-o em **Fundo de caixa**.
 2. Durante o dia: **Reforço** quando põe dinheiro na gaveta, **Sangria** quando tira. Não contam como venda nem como despesa.
@@ -217,7 +233,7 @@ Na **Carteira**, toque em **Fecho de caixa**. Junta os caixas de todos: vendas d
 
 ## 9. Relatórios — dono/gerente
 
-Abra **Menu → Relatórios** e veja o desempenho do negócio:
+Abra **Mais → Relatórios** e veja o desempenho do negócio:
 
 - **Faturamento** (quanto vendeu no período)
 - **Lucro bruto** e **margem**
@@ -234,7 +250,7 @@ Toque em **Exportar** → escolha **Exportar CSV** ou **Exportar PDF**. O relat�
 
 ## 10. Lojas e Funcionários (dono)
 
-Abra **Menu → Lojas** — são 4 abas:
+Abra **Mais → Lojas** — são 4 abas:
 
 - **Lojas**: cadastre as suas lojas. Cada loja tem stock e caixa próprios. Na ficha da loja ponha o NUIT, o telefone e a mensagem do fim do recibo.
 - **Funcionários**: crie contas para quem trabalha com você e escolha o cargo:
@@ -254,7 +270,7 @@ Vem desligado. Se o seu negócio cobra IVA, escolha a taxa em **Ajustes**. Os pr
 
 ## 11. Segurança (todas as contas)
 
-Em **Menu → Segurança** você encontra:
+Em **Mais → Segurança** você encontra:
 
 - **Autenticação em Dois Fatores**: activar/gerir o segundo fator (app autenticador). Com o 2FA activo, entrar e confirmar operações de dinheiro pede o código de 6 dígitos.
 - **Trocar senha**: altere a sua senha (pede a senha actual para confirmar).
@@ -264,7 +280,7 @@ Em **Menu → Segurança** você encontra:
 
 ## 12. Add-ons (dono)
 
-O **Menu → Add-ons** mostra os extras activos no seu plano (geridos pelo administrador):
+O **Mais → Add-ons** mostra os extras activos no seu plano (geridos pelo administrador):
 
 - **Factura Personalizada**: crie facturas com o layout da sua marca (logotipo, cores), numeração automática por loja e envio por **WhatsApp**.
 - **Cotações / Orçamentos**: crie cotações com modelo personalizado e acompanhe o estado — **rascunho → enviada → aceite/rejeitada**. Exporta em PDF. **Fazer venda** abre o balcão já preenchido com a cotação.
@@ -292,7 +308,7 @@ Se a internet cair no momento de uma venda, compra, despesa, fiado, pagamento, d
 - Atenção: Olhe os **alertas de validade** toda semana — produto vencido é prejuízo.
 - Produtos com **foto** são muito mais fáceis de identificar no balcão.
 - O app guarda a sua sessão com segurança — você só precisa entrar uma vez (e pode usar biometria para reabrir).
-- Precisa de conexão para vender? No modo online sim — mas se a conexão cair, a venda **não se perde**: fica na fila offline (seção 13) e sobe sozinha.
+- Precisa de ligação para vender? Só na primeira vez que entra. Depois, a app abre sem rede com os últimos dados guardados (até 7 dias) e as vendas ficam na fila (secção 13) até a ligação voltar.
 
 ---
 
@@ -314,7 +330,7 @@ Não por muito tempo: o acesso é **derrubado na hora** quando o dono o desactiv
 Abra a venda → **Anular venda** (só dono/gerente). O stock volta aos lotes certos e o caixa é estornado. A venda fica no histórico marcada como **Anulada**.
 
 **O meu stock não bate com o que contei.**
-Confira se não houve vendas não anuladas, compras ou ajustes manuais de stock na edição do produto. Veja o histórico em **Menu → Stock → Movimentos** e corrija com **Fazer inventário** (dono/gerente).
+Confira se não houve vendas não anuladas, compras ou ajustes manuais de stock na edição do produto. Veja o histórico em **Mais → Stock → Movimentos** e corrija com **Fazer inventário** (dono/gerente).
 
 **A foto do produto não aparece.**
 A foto pode não ter enviado por falta de internet no momento do cadastro (o produto é salvo mesmo assim). Abra o produto → **Editar produto** → adicione a foto de novo. Se continuar, veja o [Troubleshooting](TROUBLESHOOTING.md).
@@ -323,7 +339,7 @@ A foto pode não ter enviado por falta de internet no momento do cadastro (o pro
 O esperado é o fundo de caixa, mais tudo o que entrou em dinheiro (vendas, fiado recebido, reforços), menos o que saiu em dinheiro (despesas, compras, devoluções, sangrias). Cartão, M-Pesa, E-Mola e transferência não entram. Confira se alguém tirou dinheiro sem registar uma sangria ou uma despesa.
 
 **Posso ter mais de uma loja?**
-Sim — o número de lojas depende do seu **plano** (veja em **Menu → Lojas → Planos**). Cada loja tem stock, vendas e caixa separados.
+Sim — o número de lojas depende do seu **plano** (veja em **Mais → Lojas → Planos**). Cada loja tem stock, vendas e caixa separados.
 
 **As vendas anuladas contam nos relatórios?**
 Não. Vendas anuladas ficam no histórico (auditoria), mas **saem** do faturamento, dos indicadores e do resumo do dia.
@@ -332,13 +348,13 @@ Não. Vendas anuladas ficam no histórico (auditoria), mas **saem** do faturamen
 Sim — **Exportar CSV** ou **Exportar PDF** na tela de Relatórios, e partilhar por WhatsApp, e-mail etc.
 
 **O que são Add-ons e como activo um?**
-Add-ons são extras do seu plano (factura personalizada, cotações, relatórios avançados, gestão de funcionários, transferências). Eles são **activados pelo administrador** — para pedir, use **Menu → Lojas → Planos**. Depois de activos, aparecem em **Menu → Add-ons**.
+Add-ons são extras do seu plano (factura personalizada, cotações, relatórios avançados, gestão de funcionários, transferências). Eles são **activados pelo administrador** — para pedir, use **Mais → Lojas → Planos**. Depois de activos, aparecem em **Mais → Add-ons**.
 
 **O app mudou de idioma/moeda do nada?**
-A moeda e o idioma são definidos pelo dono em **Menu → Lojas → Ajustes** e valem para o negócio inteiro, na hora. Se mudou, foi uma alteração feita nas definições — pode voltar a alterar lá.
+A moeda e o idioma são definidos pelo dono em **Mais → Lojas → Ajustes** e valem para o negócio inteiro, na hora. Se mudou, foi uma alteração feita nas definições — pode voltar a alterar lá.
 
 **A comissão do funcionário é calculada como?**
-Pelas **vendas reais** dele (vendas registadas com a conta do funcionário activo), com a taxa definida pelo dono em **Menu → Add-ons → Gestão de Funcionários** (500 pontos = 5%).
+Pelas **vendas reais** dele (vendas registadas com a conta do funcionário activo), com a taxa definida pelo dono em **Mais → Add-ons → Gestão de Funcionários** (500 pontos = 5%).
 
 ---
 

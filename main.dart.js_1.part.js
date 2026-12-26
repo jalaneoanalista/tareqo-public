@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-cxI(d,e){var x=0,w=A.k(y.a),v,u,t,s,r,q,p,o,n,m,l,k,j
-var $async$cxI=A.f(function(f,g){if(f===1)return A.h(g,w)
+cD2(d,e){var x=0,w=A.k(y.a),v,u,t,s,r,q,p,o,n,m,l,k,j
+var $async$cD2=A.f(function(f,g){if(f===1)return A.h(g,w)
 for(;;)switch(x){case 0:k=b.G
 j=k.document.getElementById("tareqo-receipt")
 if(j!=null)j.remove()
@@ -16,16 +16,16 @@ r=s.createElement("style")
 k=e===58?10:12
 r.textContent="@page{size:"+j+"mm auto;margin:3mm}body{margin:0;color:#000;font:"+k+"px system-ui,sans-serif}p{margin:1px 0;display:flex;justify-content:space-between;gap:8px}.c{display:block;text-align:center;white-space:pre-line}.b{font-weight:700}.l{font-size:1.3em}hr{border:0;border-top:1px dashed #000;margin:6px 0}"
 s.head.append(r)
-for(k=d.length,q=0;q<d.length;d.length===k||(0,A.E)(d),++q){p=d[q]
+for(k=d.length,q=0;q<d.length;d.length===k||(0,A.F)(d),++q){p=d[q]
 j=p.a
-if(j===B.DU){j=s.body
+if(j===B.Ex){j=s.body
 j.toString
 j.append(s.createElement("hr"))
 continue}o=s.createElement("p")
-A:{if(B.DR===j){j="c b l"
-break A}if(B.DS===j){j="c b"
-break A}if(B.DT===j){j="c"
-break A}if(B.wn===j){j="b l"
+A:{if(B.Eu===j){j="c b l"
+break A}if(B.Ev===j){j="c b"
+break A}if(B.Ew===j){j="c"
+break A}if(B.wQ===j){j="b l"
 break A}j=""
 break A}o.className=j
 j=p.c
@@ -39,11 +39,11 @@ v=!0
 x=1
 break
 case 1:return A.i(v,w)}})
-return A.j($async$cxI,w)}}
+return A.j($async$cD2,w)}}
 A=c[0]
 B=c[2]
 C=a.updateHolder(c[3],C)
 var z=a.updateTypes([])
-var y={a:A.a6("G")}};
-(a=>{a["fsaOqGIhN8u5Abs4vSDS0Db4pA4="]=a.current})($__dart_deferred_initializers__);
+var y={a:A.a7("G")}};
+(a=>{a["7RNLkwY0rSfsqbmHV4ADHcmhz5E="]=a.current})($__dart_deferred_initializers__);
 //# sourceMappingURL=main.dart.js_1.part.js.map

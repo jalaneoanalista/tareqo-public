@@ -20,7 +20,7 @@ A simple and complete guide to using your day-to-day management system: stock, s
 
 If two-step verification is enabled for your account, after typing your password the app asks for the **code from your authenticator app** (e.g., Google Authenticator). Type the 6-digit code to sign in.
 
-- To enable or manage 2FA: **Menu → Security → Two-Factor Authentication**. Keep the backup key shown during setup — it lets you sign in if you lose your phone.
+- To enable or manage 2FA: **More → Security → Two-Factor Authentication**. Keep the backup key shown during setup — it lets you sign in if you lose your phone.
 - In SaaS mode, the owner can **require** 2FA for money operations: **Stores → Settings**.
 
 ---
@@ -42,11 +42,23 @@ The home screen shows your business summary **for the active store**, with a **p
 
 ### Quick actions
 
-The **+** button (corner of the screen) opens the action menu: **New sale**, **Add expense**, **Add product**, **Add customer** and **Register credit**.
+The **Sell** button, in the centre of the bar, opens the sale from any screen. **Home** has buttons for **Expense**, **Product**, **Customer** and **Credit**. On the other screens, **+** creates something for that screen.
+
+When something is waiting, Home shows **To do today**: a register left open, overdue credits and products to restock. Tap the line to deal with it.
+
+To go faster, swipe a credit to the left to collect it, or a product running low to restock it.
 
 ### Navigation
 
-The bottom bar has 4 tabs: **Home**, **Sales**, **Wallet** and **Menu**. On wide screens (tablet/desktop) navigation becomes a side rail. The **Products**, **Credit** and **Customers** modules live inside **Menu** (the tab stays highlighted when you open them). Purchases and Reports open from the Menu — **owner/manager** only.
+The bar has **Home**, **Sales**, **Sell**, **Products** and **More**. On wide screens it moves to the side. **More** gathers everything else in groups (Money, Store, Management and App), with search. **Finance** is there and also on the **Cash** card on Home. Purchases, Stock and Reports are for the **owner/manager** only.
+
+### Reminders and shortcuts on the phone
+
+In **More > Reminders** you choose when the phone tells you about credit due that day and a cash register left open. It works with the app closed, and the reminders show no names or amounts. They show what the app knew the last time you opened it.
+
+On the phone's home screen, press and hold the TAREQO icon to go straight to **Sell**, **Scan code** or **Expense**.
+
+When there is a new version, a bar appears at the top. Tap **Update** to download it.
 
 ### On a computer (Windows and Web)
 
@@ -64,7 +76,7 @@ The bottom bar has 4 tabs: **Home**, **Sales**, **Wallet** and **Menu**. On wide
 The system can have **multiple stores** (e.g., Central Store, Neighbourhood Store). Each store has its **own stock, sales and cash**.
 
 - **Quick switch:** tap the **pill with the store name** at the top of Home (and on the app bars of Products, Sales, Wallet and Customers) and pick the store — everything shows that store's data instantly.
-- You can also switch in **Menu → Stores → Settings tab → "Active store"** section.
+- You can also switch in **More → Stores → Settings tab → "Active store"** section.
 
 > With a single store, the switcher doesn't appear — there is nothing to choose.
 
@@ -74,7 +86,7 @@ The system can have **multiple stores** (e.g., Central Store, Neighbourhood Stor
 
 ### Adding a product
 
-1. Open **Menu → Products** → tap **New product**.
+1. Open **Products** → tap **New product**.
 2. Fill in the **name** and, if you want, the **description**.
 3. Enter the **purchase price** and the **sale price**.
 4. **Stock quantity**: enter how many units you have (e.g., `50`).
@@ -99,7 +111,7 @@ The system can have **multiple stores** (e.g., Central Store, Neighbourhood Stor
 
 ### Keeping track of stock — owner/manager
 
-In **Menu → Stock**:
+In **More → Stock**:
 
 - **To restock**: products below their minimum. From there you open a purchase already filled in.
 - **Movements**: every item in and out, with who did it and why.
@@ -110,7 +122,7 @@ In **Menu → Stock**:
 
 ## 5. Sales (Checkout)
 
-1. Tap **New sale** (**Sales** tab or the **+** menu).
+1. Tap **New sale** (or **Sell**, in the centre of the bar).
 2. Search for the product or **scan the barcode** (camera or label scale).
 3. Adjust the **quantity** (weight products accept decimals: `1.75`).
 4. Choose the **payment method**: Cash, Debit card, Credit card, M-Pesa, E-Mola or Bank transfer.
@@ -119,10 +131,14 @@ In **Menu → Stock**:
 On the same screen you can also:
 
 - **Discount**: an amount or a percentage. The owner sets the most employees can give (10% to begin with).
+- **Several items with the camera**: the camera stays open; scan one code after another and tap the button at the bottom to finish.
+- **Review the sale**: tap the total at the bottom to change quantities or remove items.
 - **Split or credit**: part in cash, part in M-Pesa, or leave the rest as credit for a customer.
 - **Put on hold**: keeps an unfinished sale so you can serve someone else. It stays on this device only.
 
 > ✓ Stock is deducted automatically — **oldest lot first** (FIFO), so nothing expires sitting on the shelf.
+
+To find an old sale, type its number, product, payment or customer name in **Sales**. The name exists on credit sales and on sales that came from a quotation.
 
 ### Receipt and sharing
 
@@ -131,7 +147,7 @@ On the same screen you can also:
 
 ### Printing receipts
 
-1. Open **Menu → Printer** and choose the connection and the paper width (58 or 80 mm).
+1. Open **More → Printer** and choose the connection and the paper width (58 or 80 mm).
 2. Tap **Print test**. If accents come out wrong, turn on **Print without accents**.
 3. If you like, turn on **Print after each sale** and **Open the cash drawer**.
 
@@ -164,8 +180,8 @@ If a sale was made by mistake:
 
 ## 6. Purchases (stock intake) — owner/manager
 
-1. Open **Menu → Purchases** → tap **New purchase**.
-2. Enter the **supplier** — the ones already used are suggested; contacts are kept in **Menu → Suppliers**.
+1. Open **More → Purchases** → tap **New purchase**.
+2. Enter the **supplier** — the ones already used are suggested; contacts are kept in **More → Suppliers**.
 3. Add the purchased products and quantities.
 4. **Expiry (optional)**: for perishable products, choose the lot date.
 5. Choose how you paid. If **on credit**, the debt to the supplier is recorded.
@@ -175,8 +191,8 @@ If a sale was made by mistake:
 
 ## 7. Customers and Credit
 
-- **Customers**: register your customers with name, phone and e-mail (**Menu → Customers**).
-- **Register credit**: when a customer takes goods to pay later, register the amount and due date (**+** menu → **Register credit**).
+- **Customers**: register your customers with name, phone and e-mail (**More → Customers**).
+- **Register credit**: when a customer takes goods to pay later, register the amount and due date (**Home → Credit**).
 - On the **Wallet → Credit** tab you see:
   - **Pending** = who still owes (total to receive).
   - **Settled** = history of who already paid.
@@ -198,7 +214,7 @@ The **Wallet** tab shows money movements: **income**, **expenses** and the **bal
 
 ### Cash register: open, move and close
 
-Each person has **their own register** in each store (**Menu → Cash register**, or the card on Home).
+Each person has **their own register** in each store (**More → Cash register**, or the card on Home).
 
 1. **Open register**: count the change you start with and enter it in **Opening cash**.
 2. During the day: **Cash in** when you put money in the drawer, **Cash out** when you take it. They count neither as a sale nor as an expense.
@@ -217,7 +233,7 @@ In the **Wallet**, tap **Cash closing**. It brings everyone's registers together
 
 ## 9. Reports — owner/manager
 
-Open **Menu → Reports** and see your business performance:
+Open **More → Reports** and see your business performance:
 
 - **Revenue** (how much you sold in the period)
 - **Gross profit** and **margin**
@@ -234,7 +250,7 @@ Tap **Export** → choose **Export CSV** or **Export PDF**. The report is genera
 
 ## 10. Stores and Employees (owner)
 
-Open **Menu → Stores** — there are 4 tabs:
+Open **More → Stores** — there are 4 tabs:
 
 - **Stores**: register your stores. Each store has its own stock and cash. On the store's page set the tax number (NUIT), the phone and the message at the end of the receipt.
 - **Employees**: create accounts for the people who work with you and choose the role:
@@ -254,7 +270,7 @@ It starts turned off. If your business charges VAT, choose the rate in **Setting
 
 ## 11. Security (all accounts)
 
-In **Menu → Security** you'll find:
+In **More → Security** you'll find:
 
 - **Two-Factor Authentication**: enable/manage the second factor (authenticator app). With 2FA on, signing in and confirming money operations asks for the 6-digit code.
 - **Change password**: change your password (asks for the current one to confirm).
@@ -264,7 +280,7 @@ In **Menu → Security** you'll find:
 
 ## 12. Add-ons (owner)
 
-**Menu → Add-ons** shows the extras active on your plan (managed by the administrator):
+**More → Add-ons** shows the extras active on your plan (managed by the administrator):
 
 - **Custom Invoice**: create invoices with your brand layout (logo, colours), per-store automatic numbering and **WhatsApp** sending.
 - **Quotations**: create quotations with a custom template and track status — **draft → sent → accepted/rejected**. Exports to PDF. **Make sale** opens checkout already filled in with the quotation.
@@ -292,7 +308,7 @@ If the internet drops during a sale, purchase, credit, settlement or cancellatio
 - Warning: Check the **expiry alerts** every week — expired product is lost money.
 - Products with a **photo** are much easier to identify at checkout.
 - The app keeps your session secure — you only sign in once (and can use biometrics to unlock).
-- Need a connection to sell? In online mode yes — but if the connection drops, the sale **isn't lost**: it goes to the offline queue (section 13) and uploads by itself.
+- Need a connection to sell? Only the first time you sign in. After that, the app opens offline with the last saved data (up to 7 days) and sales wait in the queue (section 13) until the connection is back.
 
 ---
 
@@ -314,7 +330,7 @@ Not for long: access is **revoked instantly** when the owner deactivates them. I
 Open the sale → **Cancel sale** (owner/manager only). Stock returns to the exact lots and the cash is reversed. The sale stays in history marked as **Cancelled**.
 
 **My stock doesn't match what I counted.**
-Check for un-cancelled sales, purchases, or manual stock adjustments made in product edit. See the history in **Menu → Stock → Movements** and correct it with **Stock count** (owner/manager).
+Check for un-cancelled sales, purchases, or manual stock adjustments made in product edit. See the history in **More → Stock → Movements** and correct it with **Stock count** (owner/manager).
 
 **A product photo doesn't show up.**
 The photo may have failed to upload due to lack of internet at the time (the product is still saved). Open the product → **Edit product** → add the photo again. If it persists, see the [Troubleshooting guide](TROUBLESHOOTING.md).
@@ -323,7 +339,7 @@ The photo may have failed to upload due to lack of internet at the time (the pro
 The expected amount is the opening cash, plus everything that came in as cash (sales, credit received, cash in), minus what went out as cash (expenses, purchases, returns, cash out). Card, M-Pesa, E-Mola and transfers don't count. Check whether someone took money without recording a cash out or an expense.
 
 **Can I have more than one store?**
-Yes — the number of stores depends on your **plan** (see **Menu → Stores → Upgrades**). Each store has separate stock, sales and cash.
+Yes — the number of stores depends on your **plan** (see **More → Stores → Upgrades**). Each store has separate stock, sales and cash.
 
 **Do cancelled sales count in reports?**
 No. Cancelled sales stay in history (auditing), but **leave** revenue, KPIs and the day summary.
@@ -332,13 +348,13 @@ No. Cancelled sales stay in history (auditing), but **leave** revenue, KPIs and 
 Yes — **Export CSV** or **Export PDF** on the Reports screen, and share via WhatsApp, e-mail, etc.
 
 **What are Add-ons and how do I activate one?**
-Add-ons are extras of your plan (custom invoice, quotations, advanced reports, employee management, transfers). They are **activated by the administrator** — to request one, use **Menu → Stores → Upgrades**. Once active, they appear in **Menu → Add-ons**.
+Add-ons are extras of your plan (custom invoice, quotations, advanced reports, employee management, transfers). They are **activated by the administrator** — to request one, use **More → Stores → Upgrades**. Once active, they appear in **More → Add-ons**.
 
 **The app suddenly changed language/currency?**
-Currency and language are set by the owner in **Menu → Stores → Settings** and apply to the whole business, instantly. If they changed, a setting was changed — you can change it back there.
+Currency and language are set by the owner in **More → Stores → Settings** and apply to the whole business, instantly. If they changed, a setting was changed — you can change it back there.
 
 **How is the employee commission calculated?**
-From their **real sales** (sales registered with the employee's account active), using the rate set by the owner in **Menu → Add-ons → Employee Management** (500 points = 5%).
+From their **real sales** (sales registered with the employee's account active), using the rate set by the owner in **More → Add-ons → Employee Management** (500 points = 5%).
 
 ---
 
