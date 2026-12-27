@@ -37,6 +37,20 @@
     }
   }
 
+  // Ao fim de 8 segundos o arranque diz que a ligação está lenta e dá um
+  // contacto, em vez de parecer avariado. Em português, como o login.
+  setTimeout(function () {
+    var label = document.getElementById('splash-text');
+    if (!label) return;
+    var link = document.createElement('a');
+    link.href = 'https://wa.me/258846606062';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = 'fale connosco';
+    label.textContent = 'A ligação está lenta. Já falta pouco, ou ';
+    label.append(link, '.');
+  }, 8000);
+
   // Remove o ecrã de abertura assim que o Flutter desenha o 1.º frame
   // (evento padrão do embedder web; o #splash é só visual).
   window.addEventListener('flutter-first-frame', function () {

@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-cD2(d,e){var x=0,w=A.k(y.a),v,u,t,s,r,q,p,o,n,m,l,k,j
-var $async$cD2=A.f(function(f,g){if(f===1)return A.h(g,w)
+cD4(d,e){var x=0,w=A.k(y.a),v,u,t,s,r,q,p,o,n,m,l,k,j
+var $async$cD4=A.f(function(f,g){if(f===1)return A.h(g,w)
 for(;;)switch(x){case 0:k=b.G
 j=k.document.getElementById("tareqo-receipt")
 if(j!=null)j.remove()
@@ -39,11 +39,10 @@ v=!0
 x=1
 break
 case 1:return A.i(v,w)}})
-return A.j($async$cD2,w)}}
+return A.j($async$cD4,w)}}
 A=c[0]
 B=c[2]
 C=a.updateHolder(c[3],C)
 var z=a.updateTypes([])
 var y={a:A.a7("G")}};
-(a=>{a["7RNLkwY0rSfsqbmHV4ADHcmhz5E="]=a.current})($__dart_deferred_initializers__);
-//# sourceMappingURL=main.dart.js_1.part.js.map
+(a=>{a["wRburGW3p+DY6VZeO9KC9Pc8xV8="]=a.current})($__dart_deferred_initializers__);

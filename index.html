@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt">
 <head>
   <!--
     If you are serving your web app in a path other than the root, change the
@@ -17,6 +17,8 @@
   <base href="/">
 
   <meta charset="UTF-8">
+  <!-- Sem isto, o ecrã de abertura aparece minúsculo no telemóvel até o Flutter arrancar. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <!--
     SEC-06: a Content Security Policy é aplicada por boot.js (meta inserida
     no <head> antes de qualquer outro script), e não aqui, porque o modo de
@@ -27,7 +29,7 @@
   -->
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="TAREQO — gestão empresarial multi-tenant (estoque, vendas, fiado, compras e relatórios).">
+  <meta name="description" content="Tareqo: vendas, stock, fiado e caixa da sua loja, no telemóvel e no computador.">
   <meta name="theme-color" content="#0A0E15">
 
   <!-- iOS meta tags & icons -->
@@ -44,6 +46,8 @@
 
   <title>TAREQO</title>
   <script src="boot.js"></script>
+  <!-- O motor do Flutter vem daqui: abrir já a ligação poupa a espera depois. -->
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
   <link rel="manifest" href="manifest.json">
   <style>
     /* Mesmo canvas e ícone do splash nativo, sem fonte externa. */
@@ -98,6 +102,15 @@
     @media (prefers-reduced-motion: reduce) {
       #splash .progress::after { animation: none; width: 100%; opacity: 0.4; }
     }
+    #splash p {
+      max-width: 300px;
+      min-height: 44px;
+      margin: 0;
+      padding: 0 24px;
+      font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      text-align: center;
+    }
+    #splash a { color: inherit; }
     @media (prefers-color-scheme: dark) {
       html, body, #splash { background: #0A0E15; color: #FFFFFF; }
       #splash .progress { background: rgba(255, 255, 255, 0.16); }
@@ -109,6 +122,7 @@
   <div id="splash" role="status" aria-label="TAREQO">
     <img src="icons/splash.png" alt="TAREQO" width="144" height="144">
     <div class="progress" aria-hidden="true"></div>
+    <p id="splash-text">A abrir o Tareqo…</p>
   </div>
   <!--
     You can customize the "flutter_bootstrap.js" script.
