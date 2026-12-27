@@ -3,21 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tareqo: vendas, stock, fiado e caixa para a sua loja</title>
+  <meta name="description" content="O Tareqo regista as vendas, actualiza o stock e guarda o fiado da sua loja. No telemóvel e no computador, mesmo sem internet. 14 dias grátis, sem cartão.">
   <meta name="theme-color" content="#fbfbfd">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="O Tareqo regista as vendas, actualiza o stock e guarda o fiado da sua loja. Funciona no telemóvel e no computador, mesmo sem internet. Feito para o comércio em Moçambique.">
+  <link rel="canonical" href="https://www.tareqo.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Tareqo: vendas, stock e fiado da sua loja">
-  <meta property="og:description" content="Saiba quanto vendeu, o que falta e quem lhe deve. 14 dias grátis no Android, Windows e Web.">
+  <meta property="og:site_name" content="Tareqo">
+  <meta property="og:title" content="Saiba quanto vendeu, o que falta e quem lhe deve.">
+  <meta property="og:description" content="Vendas, stock, fiado e caixa da sua loja, no telemóvel e no computador. 14 dias grátis, sem cartão.">
   <meta property="og:locale" content="pt_MZ">
-  <meta property="og:url" content="https://tareqo.com/">
-  <meta property="og:image" content="https://tareqo.com/assets/dashboard-2x.webp">
-  <title>Tareqo: vendas, stock, fiado e caixa para a sua loja</title>
+  <meta property="og:url" content="https://www.tareqo.com/">
+  <meta property="og:image" content="https://www.tareqo.com/assets/partilha.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tareqo: saiba quanto vendeu, o que falta e quem lhe deve">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/Inter-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/fotos/comerciante-1600.jpg" imagesrcset="assets/fotos/comerciante-800.jpg 800w, assets/fotos/comerciante-1600.jpg 1600w" imagesizes="(max-width: 900px) 100vw, 560px" fetchpriority="high">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"SoftwareApplication","name":"Tareqo","url":"https://www.tareqo.com/","applicationCategory":"BusinessApplication","operatingSystem":"Android, Windows, Web","inLanguage":["pt","en","fr"],
+     "description":"Vendas, stock, fiado e caixa para lojas, mercearias e pastelarias em Moçambique.",
+     "offers":[{"@type":"Offer","name":"Essencial","price":"750","priceCurrency":"MZN"},{"@type":"Offer","name":"Profissional","price":"1750","priceCurrency":"MZN"},{"@type":"Offer","name":"Empresa","price":"3500","priceCurrency":"MZN"}]},
+    {"@type":"FAQPage","mainEntity":[
+     {"@type":"Question","name":"Funciona sem internet?","acceptedAnswer":{"@type":"Answer","text":"Nas aplicações para Android e Windows, sim, depois de entrar uma primeira vez com internet. A versão Web precisa de internet."}},
+     {"@type":"Question","name":"Como funciona o teste grátis?","acceptedAnswer":{"@type":"Answer","text":"Crie a conta e registe o negócio: entra logo, sem esperar aprovação e sem cartão, com 14 dias para usar à vontade. No fim, só paga se quiser continuar."}},
+     {"@type":"Question","name":"Quanto custa?","acceptedAnswer":{"@type":"Answer","text":"A partir de 750 MZN por mês, para uma loja e até 3 funcionários. Até 3 lojas são 1.750 MZN, e até 10 lojas 3.500 MZN. Quem paga o ano inteiro tem 10 % de desconto."}}
+    ]}
+  ]}
+  </script>
   <!-- Meta Pixel: Tareqo Website -->
   <script>
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -28,8 +46,8 @@
   fbq('init','1004650972358787');
   fbq('track','PageView');
   </script>
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1004650972358787&ev=PageView&noscript=1"/></noscript>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=1004650972358787&ev=PageView&noscript=1"></noscript>
 </head>
 <body id="inicio">
   <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
@@ -38,292 +56,275 @@
     <div class="wrap nav-inner">
       <a class="brand" href="#inicio" aria-label="Tareqo, início"><img src="assets/favicon.svg" width="28" height="28" alt=""><span>TAREQO</span></a>
       <nav class="nav-links" aria-label="Navegação principal">
-        <a href="#funcionalidades">Funcionalidades</a>
-        <a href="#comecar">Como começar</a>
-        <a class="nav-keep" href="#precos">Preços</a>
-        <a href="#duvidas">Dúvidas</a>
+        <a href="#funcionalidades">O que faz</a>
+        <a href="#precos">Preços</a>
+        <a href="#duvidas">Perguntas</a>
         <a href="downloads.html">Descarregar</a>
+        <a class="nav-keep" href="https://app.tareqo.com/">Entrar</a>
       </nav>
-      <a class="btn btn-sm btn-ink" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Experimentar grátis<span class="sr-only"> (abre o Tareqo Web numa nova janela)</span></a>
+      <a class="btn btn-sm btn-ink" data-bloco="topo-barra" href="https://app.tareqo.com/#/criar-conta">Criar conta</a>
     </div>
   </header>
 
   <main id="conteudo" tabindex="-1">
 
-    <!-- Hero -->
+    <!-- 1. Topo: a promessa e a venda que se experimenta -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="kicker">Gestão para lojas, mercearias e pastelarias</p>
+          <p class="kicker">Para lojas, mercearias e pastelarias</p>
           <h1 id="hero-title">Saiba quanto vendeu, o que falta e quem lhe deve.</h1>
-          <p class="lead">O Tareqo regista cada venda, actualiza o stock e guarda o fiado dos seus clientes. No telemóvel ou no computador da loja, mesmo quando a internet falha.</p>
-          <div class="cta-row">
-            <a class="btn btn-ink btn-lg" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Experimentar 14 dias grátis<span class="sr-only"> (abre o Tareqo Web numa nova janela)</span></a>
-            <a class="link-arrow whatsapp-link" data-message="demo" href="#demonstracao" target="_blank" rel="noopener noreferrer">Pedir demonstração no WhatsApp <span aria-hidden="true">›</span><span class="sr-only"> (abre numa nova janela)</span></a>
+          <p class="lead">O Tareqo regista cada venda, actualiza o stock e guarda o fiado. No telemóvel ou no computador da loja, mesmo quando a internet falha.</p>
+          <div class="cta-row" data-topo-cta>
+            <a class="btn btn-ink btn-lg" data-bloco="topo" href="https://app.tareqo.com/#/criar-conta">Criar conta grátis</a>
+            <a class="link-arrow whatsapp-link" data-message="demo" href="https://wa.me/258846606062" target="_blank" rel="noopener noreferrer">Falar no WhatsApp <span aria-hidden="true">›</span></a>
           </div>
-          <ul class="reassure" aria-label="Condições">
-            <li>14 dias grátis, sem esperar aprovação</li>
-            <li>Android, Windows e Web</li>
-            <li>Apoio em português</li>
-          </ul>
+          <p class="hero-price"><strong>14 dias grátis, sem cartão.</strong> Depois, desde 750 MZN por mês. São cerca de 25 por dia.</p>
         </div>
-        <div class="hero-media">
-          <figure class="photo hero-photo">
-            <img src="assets/fotos/comerciante-1600.jpg" srcset="assets/fotos/comerciante-800.jpg 800w, assets/fotos/comerciante-1600.jpg 1600w" sizes="(max-width: 900px) 100vw, 560px" width="1600" height="1840" alt="Comerciante sorridente ao balcão da sua loja de roupa, com a mercadoria exposta ao fundo" fetchpriority="high" decoding="async">
-          </figure>
-          <figure class="hero-phone">
-            <img src="assets/vendas-2x.webp" width="824" height="1830" alt="Ecrã Nova venda do Tareqo no telemóvel: carrinho com arroz e duas cervejas, catálogo e total de 2.610 MZN pronto a confirmar" loading="lazy" decoding="async">
-          </figure>
+
+        <div class="demo" id="experimentar" role="group" aria-labelledby="demo-title">
+          <p class="demo-title" id="demo-title">Experimente aqui: <strong>faça uma venda.</strong></p>
+          <div class="demo-body">
+            <div class="phone">
+              <div class="phone-screen">
+                <div class="demo-sale" data-venda>
+                  <p class="app-title">Nova venda</p>
+                  <ul class="demo-list" data-produtos>
+                    <li><span class="p-mark" aria-hidden="true">A</span><span class="p-name"><b>Arroz 5 kg</b><small>MZN 420,00</small></span></li>
+                    <li><span class="p-mark" aria-hidden="true">Ó</span><span class="p-name"><b>Óleo 1 L</b><small>MZN 165,00</small></span></li>
+                    <li><span class="p-mark" aria-hidden="true">P</span><span class="p-name"><b>Pão</b><small>MZN 12,50</small></span></li>
+                    <li><span class="p-mark" aria-hidden="true">R</span><span class="p-name"><b>Refresco 2 L</b><small>MZN 95,00</small></span></li>
+                  </ul>
+                  <div class="demo-pay" role="group" aria-label="Forma de pagamento" data-pagamento>
+                    <button type="button" data-forma="dinheiro" aria-pressed="true">Dinheiro</button>
+                    <button type="button" data-forma="mpesa" aria-pressed="false">M-Pesa</button>
+                    <button type="button" data-forma="fiado" aria-pressed="false">Fiado</button>
+                  </div>
+                  <p class="demo-total"><span data-itens>0 artigos</span><strong data-total>MZN 0,00</strong></p>
+                  <button type="button" class="demo-confirm" data-confirmar disabled>Confirmar venda</button>
+                </div>
+                <div class="demo-done" data-feito tabindex="-1" hidden>
+                  <svg class="demo-check" viewBox="0 0 48 48" width="56" height="56" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="m15 24.5 6.2 6.2L33.5 18"/></svg>
+                  <p class="app-title" data-feito-titulo>Venda concluída</p>
+                  <p class="demo-done-total" data-feito-total></p>
+                  <p class="demo-done-note" data-feito-nota></p>
+                  <p class="demo-done-ask">Agora com os produtos da sua loja.</p>
+                  <a class="demo-confirm" data-bloco="demonstracao" href="https://app.tareqo.com/#/criar-conta">Criar conta grátis</a>
+                  <button type="button" class="demo-again" data-outra>Fazer outra venda</button>
+                </div>
+              </div>
+            </div>
+            <dl class="demo-results">
+              <div data-r="recebido"><dt>Recebido hoje</dt><dd data-recebido>MZN 2.350,00</dd></div>
+              <div data-r="stock"><dt>Stock <span data-stock-nome>de arroz</span></dt><dd data-stock>14 un.</dd></div>
+              <div data-r="fiado"><dt>Fiado a receber</dt><dd data-fiado>MZN 600,00</dd><dd class="demo-who" data-fiado-quem>1 cliente</dd></div>
+            </dl>
+          </div>
+          <p class="sr-only" role="status" data-aviso></p>
+          <p class="caption">Demonstração com dados inventados. Nada é enviado.<noscript> Precisa de JavaScript para funcionar.</noscript></p>
         </div>
       </div>
     </section>
 
-    <!-- Para quem -->
-    <section class="section intro" aria-labelledby="intro-title">
-      <div class="wrap">
-        <figure class="photo photo-wide reveal">
-          <img src="assets/fotos/mercado-venda-1600.jpg" srcset="assets/fotos/mercado-venda-800.jpg 800w, assets/fotos/mercado-venda-1600.jpg 1600w" sizes="(max-width: 1168px) 100vw, 1120px" width="1600" height="899" alt="Vendedoras com bancas de tomate e cereais num mercado de Maputo, um cliente a pagar" loading="lazy" decoding="async">
-          <figcaption>Mercado em Maputo.</figcaption>
-        </figure>
-        <div class="intro-grid">
-          <div class="reveal">
-            <p class="kicker">O comércio em Moçambique</p>
-            <h2 id="intro-title" class="display display-sm">Pensado para o comércio daqui.</h2>
-          </div>
-          <div class="intro-copy reveal">
-            <p>Preços em meticais. Pagamentos em dinheiro, M-Pesa, e-Mola, cartão ou transferência. Clientes que levam hoje e pagam no fim do mês. E uma rede que nem sempre ajuda.</p>
-            <p>O Tareqo foi feito para esta realidade, sem termos de contabilista e sem formação longa. A equipa ajuda a configurar e a começar.</p>
-          </div>
-        </div>
-        <dl class="market-stats">
-          <div class="reveal">
-            <dt>8 em 10</dt>
-            <dd>trabalhadores moçambicanos estão no sector informal, da machamba à banca do mercado.</dd>
-            <dd class="market-fix">No Tareqo: vendas e fiado registados sem termos de contabilista.</dd>
-          </div>
-          <div class="reveal">
-            <dt>12 milhões</dt>
-            <dd>de contas activas de dinheiro móvel, entre M-Pesa, e-Mola e mKesh.</dd>
-            <dd class="market-fix">No Tareqo: cada venda guarda a forma de pagamento, e o caixa separa-as.</dd>
-          </div>
-          <div class="reveal">
-            <dt>1 em 5</dt>
-            <dd>moçambicanos usa a internet. Fora das cidades, a rede falha muitas vezes.</dd>
-            <dd class="market-fix">No Tareqo: vende sem rede no Android e no Windows, e envia tudo quando a ligação volta.</dd>
-          </div>
-          <div class="reveal">
-            <dt>6 em 10</dt>
-            <dd>pessoas têm acesso à electricidade. Os cortes também contam.</dd>
-            <dd class="market-fix">No Tareqo: a loja inteira cabe no telemóvel, que tem bateria própria.</dd>
-          </div>
-        </dl>
-        <p class="market-source">Fontes: <a href="https://www.undp.org/mozambique/projects/supporting-informal-enterprises-transition-towards-sustainable-growth-and-formalization-mozambique" target="_blank" rel="noopener noreferrer">PNUD Moçambique</a> (sector informal); Banco de Moçambique, Setembro de 2025, citado pela <a href="https://fintechnews.ae/28386/fintech-africa/mozambique-turns-to-fintech-to-expand-financial-inclusion/" target="_blank" rel="noopener noreferrer">Fintech News</a> (dinheiro móvel); <a href="https://datareportal.com/reports/digital-2026-mozambique" target="_blank" rel="noopener noreferrer">DataReportal, Digital 2026</a> (19,8% usam internet); <a href="https://www.worldbank.org/en/results/2025/09/02/energy-for-all-accelerating-mozambique-s-pace-towards-universal-energy-access" target="_blank" rel="noopener noreferrer">Banco Mundial</a> (60% com electricidade no fim de 2024).</p>
-      </div>
-    </section>
-
-    <!-- Vendas -->
-    <section class="section feature feature-alt" id="funcionalidades" aria-labelledby="f-vendas">
-      <div class="wrap feature-grid">
-        <div class="feature-copy reveal">
-          <p class="kicker">Vendas</p>
-          <h2 id="f-vendas" class="display display-sm">Vender sem fazer contas.</h2>
-          <p>Leia o código de barras com a câmara do telemóvel ou com um leitor USB, ou procure o produto pelo nome. Venda à unidade ou ao peso e escolha a forma de pagamento. O total é calculado sozinho.</p>
-          <ul class="ticks">
-            <li>Recibo que pode enviar ao cliente</li>
-            <li>Só o dono ou o gerente anulam uma venda</li>
-            <li>Histórico por dia e por forma de pagamento</li>
-          </ul>
-        </div>
-        <figure class="feature-media reveal">
-          <div class="video-card">
-            <video autoplay loop muted playsinline preload="metadata" width="1080" height="1920" aria-label="Gravação do Tareqo no telemóvel a registar uma venda, 29 segundos">
-              <source src="assets/tareqo-sales-demo.mp4" type="video/mp4">
-            </video>
-          </div>
-          <figcaption class="caption">Gravação da aplicação. Dados de demonstração.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- Stock -->
-    <section class="section feature" aria-labelledby="f-stock">
-      <div class="wrap feature-grid reverse">
-        <div class="feature-copy reveal">
-          <p class="kicker">Stock</p>
-          <h2 id="f-stock" class="display display-sm">O stock baixa sozinho a cada venda.</h2>
-          <p>Quando regista uma compra, o stock entra por lotes, com custo e validade. Cada venda desconta o que saiu. Se não houver quantidade suficiente, a venda não passa, e o ecrã inicial avisa quando um produto está a acabar ou perto de expirar.</p>
-          <ul class="ticks">
-            <li>Produtos com foto, categoria e vários códigos de barras</li>
-            <li>O lote que entrou primeiro é o primeiro a sair</li>
-            <li>Produção própria: a receita gasta a matéria-prima e cria o produto final</li>
-          </ul>
-        </div>
-        <figure class="photo feature-photo reveal">
-          <img src="assets/fotos/reposicao-1600.jpg" srcset="assets/fotos/reposicao-800.jpg 800w, assets/fotos/reposicao-1600.jpg 1600w" sizes="(max-width: 900px) 100vw, 520px" width="1600" height="1065" alt="Dois homens a arrumar mercadoria nas prateleiras de uma loja cheia de produtos" loading="lazy" decoding="async">
-        </figure>
-      </div>
-    </section>
-
-    <!-- Fiado e caixa -->
-    <section class="section feature feature-alt" aria-labelledby="f-dinheiro">
-      <div class="wrap feature-grid">
-        <div class="feature-copy reveal">
-          <p class="kicker">Fiado e caixa</p>
-          <h2 id="f-dinheiro" class="display display-sm">O caderno do fiado passa para o telemóvel.</h2>
-          <p>Registe quem levou, quanto deve e até quando. Os atrasados aparecem logo ao abrir a aplicação. Quando o cliente paga, o dinheiro entra no caixa, e no fim do dia vê as entradas, as saídas e o saldo.</p>
-          <ul class="ticks">
-            <li>Despesas e contas a pagar no mesmo sítio</li>
-            <li>Relatórios de vendas e produtos mais vendidos, em PDF e CSV</li>
-            <li>Comparação com o dia, a semana ou o mês anterior</li>
-          </ul>
-        </div>
-        <figure class="feature-media reveal">
-          <div class="device-desktop">
-            <div class="device-bar" aria-hidden="true"><i></i><i></i><i></i><span>Tareqo · Início</span></div>
-            <img src="assets/dashboard-2x.webp" width="1920" height="1200" alt="Ecrã inicial do Tareqo no computador: caixa de 18.136 MZN, vendas do dia com +42 % face ao período anterior, despesas, fiado a receber e gráfico das vendas dos últimos 14 dias" loading="lazy" decoding="async">
-          </div>
-          <figcaption class="caption">Ecrã real do Tareqo. Dados de demonstração.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- Offline -->
-    <section class="section feature" aria-labelledby="f-offline">
-      <div class="wrap feature-grid reverse">
-        <div class="feature-copy reveal">
-          <p class="kicker">Sem internet</p>
-          <h2 id="f-offline" class="display display-sm">A rede caiu? Continue a vender.</h2>
-          <p>No Android e no Windows, as vendas, os movimentos de caixa e o fiado feitos sem rede ficam guardados no aparelho, cifrados. Quando a ligação volta, o Tareqo envia tudo sem precisar de fazer nada.</p>
-          <ul class="ticks">
-            <li>Cada funcionário entra com o seu próprio acesso</li>
-            <li>Dono, gerente e funcionário vêem só o que lhes compete</li>
-            <li>Verificação em dois passos e desbloqueio por impressão digital</li>
-          </ul>
-        </div>
-        <figure class="photo feature-photo photo-low reveal">
-          <img src="assets/fotos/prateleira-1600.jpg" srcset="assets/fotos/prateleira-800.jpg 800w, assets/fotos/prateleira-1600.jpg 1600w" sizes="(max-width: 900px) 100vw, 520px" width="1600" height="1067" alt="Lojista a pendurar pacotes de produtos na grade de uma pequena loja" loading="lazy" decoding="async">
-        </figure>
-      </div>
-    </section>
-
-    <!-- Antes / depois -->
+    <!-- 2. O problema -->
     <section class="section compare" aria-labelledby="compare-title">
       <div class="wrap">
         <h2 id="compare-title" class="display display-sm">O que muda no fim do dia.</h2>
         <div class="compare-grid">
-          <div class="compare-col compare-before reveal">
-            <p class="compare-label">Sem o Tareqo</p>
+          <div class="compare-col compare-before">
+            <h3 class="compare-label">Com o caderno</h3>
             <ul>
               <li>Vendas anotadas à pressa, ou esquecidas</li>
-              <li>Só sabe que o produto acabou quando o cliente pede</li>
-              <li>Fiado espalhado por cadernos e pela memória</li>
-              <li>O caixa no fim do dia raramente bate certo</li>
+              <li>Só sabe que acabou quando o cliente pede</li>
+              <li>Fiado espalhado pela memória</li>
+              <li>O caixa raramente bate certo</li>
             </ul>
           </div>
-          <div class="compare-col compare-after reveal">
-            <p class="compare-label">Com o Tareqo</p>
+          <div class="compare-col compare-after">
+            <h3 class="compare-label">Com o Tareqo</h3>
             <ul>
-              <li>Cada venda registada, com número e recibo</li>
-              <li>Aviso de stock baixo e de validade no ecrã inicial</li>
-              <li>Cada dívida com nome, valor e data para pagar</li>
-              <li>Fecho de caixa com as entradas e saídas do dia</li>
+              <li>Cada venda com número e recibo</li>
+              <li>Aviso quando um produto está a acabar</li>
+              <li>Cada dívida com nome, valor e data</li>
+              <li>Fecho de caixa com o que falta ou sobra</li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Também incluído -->
-    <section class="section extras" aria-labelledby="extras-title">
-      <div class="wrap extras-grid">
-        <h2 id="extras-title" class="display display-sm">Também incluído.</h2>
-        <dl class="extras-list">
-          <div><dt>Clientes</dt><dd>Contactos ligados ao fiado, para ver quanto cada um deve.</dd></div>
-          <div><dt>Várias lojas</dt><dd>Cada loja com o seu stock, vendas e caixa, a partir do plano Profissional.</dd></div>
-          <div><dt>Língua e moeda</dt><dd>Português, inglês ou francês. Metical, dólar, euro ou real.</dd></div>
-          <div><dt>Mais quando precisar <span class="tag">Extra</span></dt><dd>Factura personalizada, cotações, relatórios avançados, transferências entre lojas e metas da equipa.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- Vídeo -->
-    <section class="section watch" id="ver" aria-labelledby="ver-title">
+    <!-- 3. O que faz: quatro separadores (sem JavaScript, aparecem todos) -->
+    <section class="section features" id="funcionalidades" aria-labelledby="f-title">
       <div class="wrap">
-        <h2 id="ver-title" class="display display-sm">Veja o Tareqo a funcionar.</h2>
-        <p class="section-sub">30 segundos, gravados na aplicação.</p>
-        <figure class="watch-frame reveal">
-          <video controls muted playsinline preload="none" poster="assets/dashboard-video-poster.webp" width="1920" height="1080" aria-label="Demonstração em vídeo do Tareqo, 30 segundos">
-            <source src="assets/tareqo-demo.mp4#t=0,30" type="video/mp4">
-            O seu navegador não reproduz este vídeo. <a href="assets/tareqo-demo.mp4">Abrir a demonstração</a>.
-          </video>
-        </figure>
+        <h2 id="f-title" class="display display-sm">A loja inteira, no bolso.</h2>
+        <div class="tabs" role="tablist" aria-labelledby="f-title" hidden>
+          <button type="button" role="tab" id="t-vendas" aria-controls="p-vendas" aria-selected="true">Vendas</button>
+          <button type="button" role="tab" id="t-stock" aria-controls="p-stock" aria-selected="false" tabindex="-1">Stock</button>
+          <button type="button" role="tab" id="t-fiado" aria-controls="p-fiado" aria-selected="false" tabindex="-1">Fiado</button>
+          <button type="button" role="tab" id="t-caixa" aria-controls="p-caixa" aria-selected="false" tabindex="-1">Caixa</button>
+        </div>
+        <div class="panels">
+          <div class="panel" id="p-vendas">
+            <div class="panel-copy">
+              <h3>Vender sem fazer contas.</h3>
+              <p>Leia o código de barras com a câmara, ou procure pelo nome. Venda à unidade ou ao peso. O total e o troco são calculados sozinhos.</p>
+              <ul class="ticks">
+                <li>Dinheiro, M-Pesa, e-Mola, cartão ou transferência</li>
+                <li>Recibo que pode enviar pelo WhatsApp</li>
+                <li>Só o dono ou o gerente anulam uma venda</li>
+              </ul>
+            </div>
+            <div class="phone phone-shot"><img src="assets/ecras/vendas.webp" width="640" height="1421" alt="Ecrã Vendas: MZN 2.617,00 hoje, mais 42 % do que ontem, e a lista das vendas por dia" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="panel" id="p-stock">
+            <div class="panel-copy">
+              <h3>O stock baixa sozinho a cada venda.</h3>
+              <p>As compras entram por lotes, com custo e validade. Cada venda desconta o que saiu, e a app avisa quando um produto está a acabar ou perto de expirar.</p>
+              <ul class="ticks">
+                <li>O lote mais antigo é o primeiro a sair</li>
+                <li>Produtos com foto, categoria e código de barras</li>
+                <li>Pastelarias: a receita gasta a matéria-prima</li>
+              </ul>
+            </div>
+            <div class="phone phone-shot"><img src="assets/ecras/stock.webp" width="640" height="1421" alt="Ecrã Produtos: cinco produtos com preço e quantidade, um deles marcado com stock baixo" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="panel" id="p-fiado">
+            <div class="panel-copy">
+              <h3>O caderno do fiado passa para o telemóvel.</h3>
+              <p>Registe quem levou, quanto deve e até quando. No dia em que vence, o telemóvel lembra-o. O cliente pode pagar tudo ou só uma parte.</p>
+              <ul class="ticks">
+                <li>Total a receber sempre à vista</li>
+                <li>Os atrasados aparecem ao abrir a app</li>
+                <li>Quando paga, o dinheiro entra no caixa</li>
+              </ul>
+            </div>
+            <div class="phone phone-shot"><img src="assets/ecras/fiado.webp" width="640" height="1421" alt="Ecrã Crédito: MZN 1.950,00 a receber, de dois clientes, com botão Receber" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="panel" id="p-caixa">
+            <div class="panel-copy">
+              <h3>No fim do dia, o caixa bate certo.</h3>
+              <p>Abra o caixa com o fundo, registe despesas e feche com a contagem. O Tareqo diz quanto devia estar na gaveta, e se falta ou sobra.</p>
+              <ul class="ticks">
+                <li>Entradas, saídas e saldo no mesmo ecrã</li>
+                <li>Cada funcionário com o seu acesso</li>
+                <li>Relatórios em PDF e CSV</li>
+              </ul>
+            </div>
+            <div class="phone phone-shot"><img src="assets/ecras/inicio.webp" width="640" height="1421" alt="Ecrã Início: caixa com MZN 6.500,00, vendas do dia, valor a receber e o que há para fazer hoje" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+        <p class="caption">Ecrãs reais do Tareqo. Dados de demonstração.</p>
       </div>
     </section>
 
-    <!-- Como começar -->
+    <!-- 4. Calculadora de fiado -->
+    <section class="section calc-section" id="fiado" aria-labelledby="calc-title">
+      <div class="wrap calc-grid">
+        <div>
+          <h2 id="calc-title" class="display display-sm">Quanto dinheiro tem na rua?</h2>
+          <p class="section-sub">Faça a conta ao fiado da sua loja. Os números que escrever não são guardados.</p>
+        </div>
+        <form class="calc" data-calculadora novalidate>
+          <div class="field">
+            <label for="calc-clientes">Clientes que lhe devem</label>
+            <input id="calc-clientes" type="text" inputmode="numeric" autocomplete="off" value="12" maxlength="7">
+          </div>
+          <div class="field">
+            <label for="calc-valor">Cada um deve, em média (MZN)</label>
+            <input id="calc-valor" type="text" inputmode="numeric" autocomplete="off" value="650" maxlength="9">
+          </div>
+          <div class="calc-out" role="status">
+            <p>Tem na rua</p>
+            <p class="calc-total" data-calc-total>MZN 7.800</p>
+            <p data-calc-nota>É o mesmo que 10 meses do plano Essencial.</p>
+          </div>
+          <div class="calc-actions">
+            <a class="btn btn-ink btn-lg" data-bloco="calculadora" href="https://app.tareqo.com/#/criar-conta">Passar o fiado para o Tareqo</a>
+            <a class="link-arrow whatsapp-link" data-message="fiado" data-calc-whatsapp href="https://wa.me/258846606062" target="_blank" rel="noopener noreferrer">Falar no WhatsApp <span aria-hidden="true">›</span></a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5. Sem rede -->
+    <section class="section offline" aria-labelledby="off-title">
+      <div class="wrap">
+        <h2 id="off-title" class="display">A rede caiu? Continue a vender.</h2>
+        <p class="offline-lead">No Android e no Windows, a app abre e vende sem internet. Só precisa de entrar uma primeira vez com rede.</p>
+        <ol class="offline-steps">
+          <li><span class="when">10:32</span><h3>A internet falha</h3><p>A app avisa e mostra os últimos dados guardados.</p></li>
+          <li><span class="when">10:40</span><h3>Vende na mesma</h3><p>Vendas, caixa e fiado ficam no aparelho, cifrados.</p></li>
+          <li><span class="when">11:15</span><h3>A rede volta</h3><p>O Tareqo envia tudo sozinho.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Como começar -->
     <section class="section steps-section" id="comecar" aria-labelledby="comecar-title">
       <div class="wrap">
-        <p class="kicker">Como começar</p>
         <h2 id="comecar-title" class="display display-sm">Três passos, e está a vender.</h2>
         <ol class="steps">
-          <li class="reveal"><span class="step-n">1</span><h3>Crie a conta</h3><p>No telemóvel, no computador ou em app.tareqo.com. Só precisa de um e-mail.</p></li>
-          <li class="reveal"><span class="step-n">2</span><h3>Comece a vender</h3><p>Registe o negócio e entra logo, com 14 dias grátis. Se quiser, ajudamos a pôr os produtos e a equipa pelo WhatsApp.</p></li>
-          <li class="reveal"><span class="step-n">3</span><h3>Escolha o plano</h3><p>No fim do teste, contrata o plano que serve à sua loja, sem perder nada do que já registou.</p></li>
+          <li><span class="step-n" aria-hidden="true">1</span><h3>Crie a conta</h3><p>Com o Google ou com o seu e-mail. Sem cartão.</p></li>
+          <li><span class="step-n" aria-hidden="true">2</span><h3>Ponha os produtos</h3><p>Nome, preço e quantidade. Se quiser, ajudamos pelo WhatsApp.</p></li>
+          <li><span class="step-n" aria-hidden="true">3</span><h3>Venda durante 14 dias</h3><p>No fim, só paga se quiser continuar. O que registou fica guardado.</p></li>
         </ol>
         <div class="cta-row cta-center">
-          <a class="btn btn-ink btn-lg" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Criar conta grátis<span class="sr-only"> (abre o Tareqo Web numa nova janela)</span></a>
-          <a class="link-arrow whatsapp-link" data-message="demo" href="#demonstracao" target="_blank" rel="noopener noreferrer">Prefere ajuda? Fale connosco <span aria-hidden="true">›</span><span class="sr-only"> (abre o WhatsApp numa nova janela)</span></a>
+          <a class="btn btn-ink btn-lg" data-bloco="passos" href="https://app.tareqo.com/#/criar-conta">Criar conta grátis</a>
         </div>
+        <figure class="desk">
+          <img src="assets/ecras/computador-1800.webp" srcset="assets/ecras/computador-900.webp 900w, assets/ecras/computador-1800.webp 1800w" sizes="(max-width: 1168px) 100vw, 1080px" width="1800" height="1125" alt="Ecrã Nova venda no computador: produtos em grelha à esquerda, carrinho com MZN 2.715,00 à direita e as formas de pagamento" loading="lazy" decoding="async">
+        </figure>
+        <h3 class="plat-title">A mesma conta no telemóvel e no computador da loja.</h3>
+        <ul class="plats">
+          <li><a href="/baixar/android"><img src="assets/brand-android.svg" alt="" width="20" height="20" loading="lazy">Android</a></li>
+          <li><a href="/baixar/windows"><img src="assets/brand-windows.svg" alt="" width="20" height="20" loading="lazy">Windows</a></li>
+          <li><a href="https://app.tareqo.com/"><img src="assets/brand-web.svg" alt="" width="20" height="20" loading="lazy">Abrir na Web</a></li>
+        </ul>
+        <p class="app-version" data-release-version>Versão <strong data-version-label>v2.14.0+54</strong> <span data-build-label>Build 54</span> · <a href="downloads.html">Como instalar</a></p>
       </div>
     </section>
 
-    <!-- Preços: os mesmos planos da aplicação (Admin → Planos). Mudar nos dois sítios. -->
+    <!-- 7. Preços: os mesmos planos da aplicação (Admin → Planos). Mudar nos dois sítios. -->
     <section class="section pricing" id="precos" aria-labelledby="precos-title">
       <div class="wrap">
-        <p class="kicker">Preços</p>
-        <h2 id="precos-title" class="display display-sm">Um preço por mês, conforme o tamanho do negócio.</h2>
-        <p class="section-sub">Pague todos os meses, ou o ano inteiro com 10 % de desconto. Comece com 14 dias grátis e só paga se quiser continuar.</p>
-        <div class="plans">
-          <article class="plan reveal" aria-labelledby="plano-essencial">
+        <h2 id="precos-title" class="display display-sm">Um preço, conforme o tamanho do negócio.</h2>
+        <p class="section-sub">Comece com 14 dias grátis. Só paga se quiser continuar.</p>
+        <div class="billing" role="group" aria-label="Como quer pagar" hidden>
+          <button type="button" data-periodo="mes" aria-pressed="true">Por mês</button>
+          <button type="button" data-periodo="ano" aria-pressed="false">Por ano <span>−10 %</span></button>
+        </div>
+        <div class="plans" data-planos="mes">
+          <article class="plan plan-main" aria-labelledby="plano-essencial">
             <h3 id="plano-essencial">Essencial</h3>
-            <p class="plan-who">Para uma loja, banca ou mercearia.</p>
-            <p class="plan-price"><strong>750</strong> <span>MZN por mês</span></p>
-            <p class="plan-year"><span class="plan-off">−10 %</span> <span>Se pagar o ano: <strong>8.100 MZN</strong>. Poupa 900 MZN.</span></p>
-            <ul class="ticks">
-              <li>1 loja</li>
-              <li>Até 3 funcionários</li>
-              <li>Cerca de 25 MZN por dia</li>
-            </ul>
-            <a class="btn btn-ink" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Experimentar 14 dias grátis<span class="sr-only">, plano Essencial (abre o Tareqo Web numa nova janela)</span></a>
+            <p class="plan-who">Uma loja, banca ou mercearia</p>
+            <p class="plan-price so-mes"><strong>750</strong> <span>MZN por mês</span></p>
+            <p class="plan-price so-ano"><strong>8.100</strong> <span>MZN por ano</span></p>
+            <p class="plan-note so-mes">Cerca de 25 MZN por dia</p>
+            <p class="plan-note so-ano">Poupa 900 MZN</p>
+            <ul class="ticks"><li>1 loja</li><li>Até 3 funcionários</li><li>Vendas, stock, fiado, caixa e relatórios</li></ul>
+            <a class="btn btn-light" data-bloco="preco-essencial" href="https://app.tareqo.com/#/criar-conta">Começar grátis<span class="sr-only"> com o plano Essencial</span></a>
           </article>
-          <article class="plan plan-main reveal" aria-labelledby="plano-profissional">
+          <article class="plan" aria-labelledby="plano-profissional">
             <h3 id="plano-profissional">Profissional</h3>
-            <p class="plan-who">Para quem tem várias lojas.</p>
-            <p class="plan-price"><strong>1.750</strong> <span>MZN por mês</span></p>
-            <p class="plan-year"><span class="plan-off">−10 %</span> <span>Se pagar o ano: <strong>18.900 MZN</strong>. Poupa 2.100 MZN.</span></p>
-            <ul class="ticks">
-              <li>Até 3 lojas</li>
-              <li>Até 10 funcionários</li>
-              <li>Stock, vendas e caixa separados por loja</li>
-              <li>Inclui transferências entre lojas e relatórios avançados</li>
-            </ul>
-            <a class="btn btn-light" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Experimentar 14 dias grátis<span class="sr-only">, plano Profissional (abre o Tareqo Web numa nova janela)</span></a>
+            <p class="plan-who">Quem tem várias lojas</p>
+            <p class="plan-price so-mes"><strong>1.750</strong> <span>MZN por mês</span></p>
+            <p class="plan-price so-ano"><strong>18.900</strong> <span>MZN por ano</span></p>
+            <p class="plan-note so-mes">Stock, vendas e caixa por loja</p>
+            <p class="plan-note so-ano">Poupa 2.100 MZN</p>
+            <ul class="ticks"><li>Até 3 lojas</li><li>Até 10 funcionários</li><li>Transferências entre lojas e relatórios avançados</li></ul>
+            <a class="btn btn-ink" data-bloco="preco-profissional" href="https://app.tareqo.com/#/criar-conta">Começar grátis<span class="sr-only"> com o plano Profissional</span></a>
           </article>
-          <article class="plan reveal" aria-labelledby="plano-empresa">
+          <article class="plan" aria-labelledby="plano-empresa">
             <h3 id="plano-empresa">Empresa</h3>
-            <p class="plan-who">Para redes de lojas e equipas grandes.</p>
-            <p class="plan-price"><strong>3.500</strong> <span>MZN por mês</span></p>
-            <p class="plan-year"><span class="plan-off">−10 %</span> <span>Se pagar o ano: <strong>37.800 MZN</strong>. Poupa 4.200 MZN.</span></p>
-            <ul class="ticks">
-              <li>Até 10 lojas</li>
-              <li>Até 50 funcionários</li>
-              <li>Stock, vendas e caixa separados por loja</li>
-              <li>Inclui os cinco extras</li>
-            </ul>
-            <a class="btn btn-ink" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Experimentar 14 dias grátis<span class="sr-only">, plano Empresa (abre o Tareqo Web numa nova janela)</span></a>
+            <p class="plan-who">Redes de lojas e equipas grandes</p>
+            <p class="plan-price so-mes"><strong>3.500</strong> <span>MZN por mês</span></p>
+            <p class="plan-price so-ano"><strong>37.800</strong> <span>MZN por ano</span></p>
+            <p class="plan-note so-mes">Stock, vendas e caixa por loja</p>
+            <p class="plan-note so-ano">Poupa 4.200 MZN</p>
+            <ul class="ticks"><li>Até 10 lojas</li><li>Até 50 funcionários</li><li>Inclui os cinco extras</li></ul>
+            <a class="btn btn-ink" data-bloco="preco-empresa" href="https://app.tareqo.com/#/criar-conta">Começar grátis<span class="sr-only"> com o plano Empresa</span></a>
           </article>
         </div>
-        <p class="plans-all"><strong>Em todos os planos:</strong> vendas, stock, fiado, caixa, clientes e relatórios, no Android, no Windows e na Web.</p>
         <details class="addons">
           <summary>Extras opcionais, a partir de 250 MZN por mês</summary>
           <dl>
@@ -336,50 +337,70 @@
           <p>Preços por mês, para juntar ao seu plano. O Profissional já inclui transferências entre lojas e relatórios avançados. O Empresa já inclui todos.</p>
         </details>
         <div class="cta-row cta-center">
-          <a class="link-arrow whatsapp-link" data-message="annual" href="#demonstracao" target="_blank" rel="noopener noreferrer">Pedir o plano anual <span aria-hidden="true">›</span><span class="sr-only"> (abre o WhatsApp numa nova janela)</span></a>
-          <a class="link-arrow whatsapp-link" data-message="sales" href="#demonstracao" target="_blank" rel="noopener noreferrer">Não sabe qual escolher? Fale connosco <span aria-hidden="true">›</span><span class="sr-only"> (abre o WhatsApp numa nova janela)</span></a>
+          <a class="link-arrow whatsapp-link" data-message="sales" href="https://wa.me/258846606062" target="_blank" rel="noopener noreferrer">Não sabe qual escolher? Pergunte-nos <span aria-hidden="true">›</span></a>
+          <a class="link-arrow whatsapp-link" data-message="annual" href="https://wa.me/258846606062" target="_blank" rel="noopener noreferrer">Pedir o plano anual <span aria-hidden="true">›</span></a>
         </div>
       </div>
     </section>
 
-    <!-- Plataformas -->
-    <section class="section platforms" id="plataformas" aria-labelledby="plat-title">
+    <!-- Testemunhos: só com clientes reais, com autorização escrita. Tirar o "hidden" quando houver.
+    <section class="section" aria-labelledby="test-title" hidden>
+      <div class="wrap"><h2 id="test-title" class="display display-sm">Quem já usa.</h2>
+        <figure><blockquote><p>…</p></blockquote><figcaption>Nome, loja, cidade</figcaption></figure></div>
+    </section> -->
+
+    <!-- 8. Confiança -->
+    <section class="section trust" aria-labelledby="trust-title">
       <div class="wrap">
-        <h2 id="plat-title" class="display display-sm">No telemóvel e no computador.</h2>
-        <p class="app-version" data-release-version aria-live="polite">Versão actual: <strong data-version-label>v2.14.0+54</strong><span data-build-label>Build 54</span></p>
-        <div class="plat-grid">
-          <a class="plat" href="/baixar/android"><img src="assets/brand-android.svg" alt="" width="22" height="22" loading="lazy"><b>Android</b><span>Telemóvel e tablet</span><em>Descarregar ›</em></a>
-          <a class="plat" href="/baixar/windows"><img src="assets/brand-windows.svg" alt="" width="22" height="22" loading="lazy"><b>Windows</b><span>O computador da loja</span><em>Descarregar ›</em></a>
-          <a class="plat" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer"><img src="assets/brand-web.svg" alt="" width="22" height="22" loading="lazy"><b>Web</b><span>Em qualquer navegador</span><em>Abrir ›<span class="sr-only"> (nova janela)</span></em></a>
-          <div class="plat plat-soon"><img src="assets/brand-apple.svg" alt="" width="22" height="22" loading="lazy"><b>iPhone e iPad</b><span>Em preparação</span><em>Em breve</em></div>
+        <figure class="photo photo-wide">
+          <img src="assets/fotos/mercado-venda-800.webp" srcset="assets/fotos/mercado-venda-800.webp 800w, assets/fotos/mercado-venda-1600.webp 1600w" sizes="(max-width: 1168px) 100vw, 1120px" width="1600" height="899" alt="Vendedoras com bancas de tomate e cereais num mercado de Maputo, um cliente a pagar" loading="lazy" decoding="async">
+          <figcaption>Mercado em Maputo</figcaption>
+        </figure>
+        <h2 id="trust-title" class="display display-sm">Feito para o comércio daqui, sem rodeios.</h2>
+        <div class="trust-grid">
+          <div>
+            <h3>Pode contar com</h3>
+            <ul class="ticks">
+              <li>Preços em meticais, e a app em português, inglês ou francês</li>
+              <li>Os dados da sua loja separados dos das outras, com ligação cifrada</li>
+              <li>Não vendemos os dados do seu negócio nem os usamos para publicidade</li>
+              <li>Ajuda pelo WhatsApp, em português</li>
+            </ul>
+          </div>
+          <div>
+            <h3>O que ainda não fazemos</h3>
+            <ul class="dashes">
+              <li>Confirmar pagamentos M-Pesa e <span class="nq">e-Mola</span> sozinhos. Regista-os, mas confirma no seu telemóvel.</li>
+              <li>App para iPhone. Está em preparação; até lá, usa a versão Web, com internet.</li>
+              <li>Estar na Play Store. No Android, instala-se a partir deste site.</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Dúvidas -->
+    <!-- 9. Perguntas -->
     <section class="section faq" id="duvidas" aria-labelledby="faq-title">
       <div class="wrap faq-grid">
         <h2 id="faq-title" class="display display-sm">Perguntas frequentes.</h2>
         <div class="faq-list">
-          <details><summary>Funciona sem internet?</summary><p>Nas aplicações para Android e Windows, sim: vendas, movimentos e fiado feitos sem rede ficam guardados no aparelho e são enviados quando a ligação volta. A versão Web precisa de internet.</p></details>
-          <details><summary>O Tareqo confirma pagamentos M-Pesa ou e-Mola sozinho?</summary><p>Ainda não. Pode registar vendas com esses métodos, mas a confirmação automática dos pagamentos móveis não está disponível.</p></details>
-          <details><summary>Quanto custa?</summary><p>A partir de 750 MZN por mês, para uma loja e até 3 funcionários. Até 3 lojas são 1.750 MZN, e até 10 lojas 3.500 MZN. Se pagar o ano inteiro, tem 10 % de desconto: 8.100, 18.900 ou 37.800 MZN por ano. Veja os <a href="#precos">planos e extras</a>.</p></details>
-          <details><summary>Como funciona o teste grátis?</summary><p>Crie a conta e registe o negócio: entra logo, sem esperar aprovação, com 14 dias para usar à vontade. No fim, contrata o plano no próprio Tareqo (Lojas → Contratar plano) e confirmamos a activação depois do pagamento. O que registou durante o teste fica guardado.</p></details>
+          <details><summary>Como funciona o teste grátis?</summary><p>Crie a conta e registe o negócio: entra logo, sem esperar aprovação e sem cartão, com 14 dias para usar à vontade. No fim, só paga se quiser continuar. Contrata o plano no próprio Tareqo (Lojas → Contratar plano) e activamos depois do pagamento.</p></details>
+          <details><summary>E se eu não perceber de computadores?</summary><p>Se usa o WhatsApp, consegue usar o Tareqo. E se ficar preso, mande mensagem: ajudamos a pôr os produtos e a equipa.</p></details>
+          <details><summary>Funciona sem internet?</summary><p>Nas aplicações para Android e Windows, sim, depois de entrar uma primeira vez com internet. As vendas, o caixa e o fiado ficam no aparelho e são enviados quando a ligação volta. A versão Web precisa de internet.</p></details>
+          <details><summary>Quanto custa?</summary><p>A partir de 750 MZN por mês, para uma loja e até 3 funcionários. Até 3 lojas são 1.750 MZN, e até 10 lojas 3.500 MZN. Se pagar o ano inteiro, tem 10 % de desconto: 8.100, 18.900 ou 37.800 MZN.</p></details>
           <details><summary>Posso usar no telemóvel e no computador ao mesmo tempo?</summary><p>Sim. A mesma conta funciona no Android, no Windows e no navegador, e cada funcionário entra com o seu próprio acesso.</p></details>
-          <details><summary>Os meus dados ficam seguros?</summary><p>Cada loja só vê os seus próprios dados, a ligação é cifrada e não vendemos nem usamos os dados do seu negócio para publicidade. Os detalhes estão na <a href="privacidade.html">política de privacidade</a>.</p></details>
+          <details><summary>Os meus dados ficam seguros?</summary><p>Cada loja só vê os seus próprios dados e a ligação é cifrada. Pode ligar a verificação em dois passos e bloquear a app com impressão digital. Os detalhes estão na <a href="privacidade.html">política de privacidade</a>.</p></details>
         </div>
       </div>
     </section>
 
-    <!-- CTA final -->
     <section class="final" id="demonstracao" aria-labelledby="final-title">
-      <img class="final-bg" src="assets/fotos/banca-maputo-1600.jpg" srcset="assets/fotos/banca-maputo-800.jpg 800w, assets/fotos/banca-maputo-1600.jpg 1600w" sizes="100vw" width="1600" height="1200" alt="" loading="lazy" decoding="async">
+      <img class="final-bg" src="assets/fotos/banca-maputo-800.webp" srcset="assets/fotos/banca-maputo-800.webp 800w, assets/fotos/banca-maputo-1600.webp 1600w" sizes="100vw" width="1600" height="1200" alt="" loading="lazy" decoding="async">
       <div class="wrap final-inner">
-        <h2 id="final-title" class="display">Experimente o Tareqo com os produtos da sua loja.</h2>
-        <p>14 dias grátis, sem esperar aprovação. Prefere ver primeiro? Mande mensagem pelo WhatsApp e marcamos uma demonstração em português.</p>
+        <h2 id="final-title" class="display">Hoje à noite, saiba quanto vendeu.</h2>
+        <p>14 dias grátis, sem cartão. Começa com o telemóvel que já tem.</p>
         <div class="cta-row cta-center">
-          <a class="btn btn-light btn-lg" href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Experimentar 14 dias grátis<span class="sr-only"> (abre o Tareqo Web numa nova janela)</span></a>
-          <a class="link-arrow link-light whatsapp-link" data-message="demo" href="#demonstracao" target="_blank" rel="noopener noreferrer">Pedir demonstração <span aria-hidden="true">›</span><span class="sr-only"> (abre o WhatsApp numa nova janela)</span></a>
+          <a class="btn btn-light btn-lg" data-bloco="fecho" href="https://app.tareqo.com/#/criar-conta">Criar conta grátis</a>
         </div>
       </div>
     </section>
@@ -387,70 +408,28 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <a class="brand" href="#inicio"><img src="assets/favicon.svg" width="22" height="22" alt=""><span>TAREQO</span></a>
-      <nav aria-label="Rodapé"><a href="#funcionalidades">Funcionalidades</a><a href="#precos">Preços</a><a href="downloads.html">Downloads</a><a href="https://app.tareqo.com/" target="_blank" rel="noopener noreferrer">Tareqo Web</a><a class="whatsapp-link" data-message="support" href="#demonstracao" target="_blank" rel="noopener noreferrer">Apoio</a><a href="privacidade.html">Privacidade</a></nav>
+      <a class="brand" href="#inicio" aria-label="Tareqo, voltar ao início"><img src="assets/favicon.svg" width="22" height="22" alt=""><span>TAREQO</span></a>
+      <nav aria-label="Rodapé"><a href="#funcionalidades">O que faz</a><a href="#precos">Preços</a><a href="downloads.html">Descarregar</a><a href="https://app.tareqo.com/">Entrar</a><a class="whatsapp-link" data-message="support" href="https://wa.me/258846606062" target="_blank" rel="noopener noreferrer">Apoio</a><a href="privacidade.html">Privacidade</a></nav>
       <p>Gestão simples para negócios em Moçambique.</p>
       <details class="credits">
         <summary>Créditos das fotografias</summary>
-        <p>Fotografias reais do Wikimedia Commons, recortadas e redimensionadas. As pessoas fotografadas não são clientes do Tareqo.</p>
+        <p>Fotografias do Wikimedia Commons, recortadas e redimensionadas. As pessoas fotografadas não são clientes do Tareqo.</p>
         <ul>
-          <li>Comerciante ao balcão: <a href="https://commons.wikimedia.org/wiki/File:2013_08_05_Mogadishu_Life_Economy_002_(9454732039).jpg" target="_blank" rel="noopener noreferrer">AMISOM Public Information</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a></li>
           <li>Mercado em Maputo: <a href="https://commons.wikimedia.org/wiki/File:2012_market_Maputo_Mozambique_7686526216.jpg" target="_blank" rel="noopener noreferrer">Rosino</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a></li>
           <li>Banca num mercado de Maputo: <a href="https://commons.wikimedia.org/wiki/File:2009_market_Maputo_Mozambique_3857767593.jpg" target="_blank" rel="noopener noreferrer">Rosino</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a></li>
-          <li>Lojista a arrumar produtos: <a href="https://commons.wikimedia.org/wiki/File:Shop_Keeper.jpg" target="_blank" rel="noopener noreferrer">Isaiah Maghanga</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></li>
-          <li>Reposição de prateleiras: <a href="https://commons.wikimedia.org/wiki/File:2013_10_23_Economy_Barclays_Remittance_Money_Transfer_001_(10471081853).jpg" target="_blank" rel="noopener noreferrer">AMISOM Public Information</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a></li>
         </ul>
       </details>
     </div>
   </footer>
 
-  <script>
-    // Configuração comercial: número em formato internacional, sem + nem espaços.
-    const WHATSAPP_NUMBER = '258846606062';
-    const WHATSAPP_MESSAGES = {
-      annual: 'Olá! Quero pagar o Tareqo por um ano, com 10 % de desconto.',
-      demo: 'Olá! Gostaria de solicitar uma demonstração do Tareqo.',
-      sales: 'Olá! Tenho interesse no Tareqo e gostaria de conhecer os preços e condições.',
-      support: 'Olá! Preciso de assistência relacionada com o Tareqo.'
-    };
-    document.querySelectorAll('.whatsapp-link').forEach((link) => {
-      const number = WHATSAPP_NUMBER.replace(/\D/g, '');
-      const message = WHATSAPP_MESSAGES[link.dataset.message];
-      if (number && message) link.href = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
-    });
+  <div class="stick" data-barra hidden>
+    <a class="btn btn-ink" data-bloco="barra-fixa" href="https://app.tareqo.com/#/criar-conta">Criar conta grátis</a>
+    <a class="btn btn-soft whatsapp-link" data-message="demo" href="https://wa.me/258846606062" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  </div>
 
-    // Entrada suave dos blocos ao rolar (desligada com "reduzir movimento").
-    (() => {
-      const items = document.querySelectorAll('.reveal');
-      if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        items.forEach((el) => el.classList.add('in'));
-        return;
-      }
-      document.documentElement.classList.add('js-reveal');
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-      }, { rootMargin: '0px 0px -8% 0px' });
-      items.forEach((el) => io.observe(el));
-    })();
-
-    // "Reduzir movimento": o vídeo em autoplay pára e ganha controlos.
-    (() => {
-      const mq = matchMedia('(prefers-reduced-motion: reduce)');
-      const apply = () => document.querySelectorAll('video[autoplay]').forEach((v) => {
-        if (mq.matches) { v.pause(); v.controls = true; } else if (v.paused) { v.controls = false; v.play().catch(() => {}); }
-      });
-      apply();
-      mq.addEventListener('change', apply);
-    })();
-
-    // Barra de navegação ganha fundo ao rolar.
-    (() => {
-      const nav = document.querySelector('.nav');
-      const onScroll = () => nav.classList.toggle('scrolled', scrollY > 8);
-      addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
-    })();
-  </script>
+  <script src="pagina.js" defer></script>
+  <script src="demo.js" defer></script>
+  <script src="calculadora.js" defer></script>
   <script src="download.js" defer></script>
   <script src="analytics.js" defer></script>
   <script src="version.js" defer></script>
