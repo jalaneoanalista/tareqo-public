@@ -12,7 +12,7 @@ Un guide simple et complet pour utiliser votre système de gestion au quotidien 
 2. Saisissez votre **e-mail** et votre **mot de passe**.
 3. Touchez **Se connecter**.
 
-> **Première fois ?** Touchez **S'inscrire**, remplissez vos informations (nom, e-mail, mot de passe), confirmez votre e-mail et enregistrez votre commerce. Vous entrez tout de suite avec **14 jours d'essai gratuit** — sans attendre d'approbation. Pour continuer après l'essai, souscrivez un forfait dans **Magasins → Souscrire un forfait** (l'équipe Tareqo confirme l'activation après le paiement).
+> **Première fois ?** Touchez **S'inscrire**, remplissez vos informations (nom, e-mail, mot de passe), confirmez votre e-mail et enregistrez votre commerce. Vous entrez tout de suite avec **14 jours d'essai gratuit** — sans attendre d'approbation. La **première étape est d'enregistrer votre magasin** : les produits, les ventes et la caisse y sont rattachés, l'app ne s'ouvre donc qu'ensuite. Pour continuer après l'essai, souscrivez un forfait dans **Magasins → Souscrire un forfait** (l'équipe Tareqo confirme l'activation après le paiement).
 
 > **Mot de passe oublié ?** Touchez **« Mot de passe oublié ? »** sur l'écran de connexion et suivez le lien envoyé par e-mail.
 

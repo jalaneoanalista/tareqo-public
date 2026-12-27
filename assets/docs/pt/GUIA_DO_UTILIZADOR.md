@@ -12,7 +12,7 @@ Um guia simples e completo para usar o seu sistema de gestão do dia a dia: stoc
 2. Digite o seu **e-mail** e a sua **senha**.
 3. Toque em **Entrar**.
 
-> **Primeira vez?** Toque em **Cadastrar**, preencha seus dados (nome, e-mail, senha), confirme o e-mail e registe o negócio. Entra logo, com **14 dias de teste grátis** — sem esperar aprovação. Para continuar depois do teste, contrate um plano em **Lojas → Contratar plano** (a equipa Tareqo confirma a activação após o pagamento).
+> **Primeira vez?** Toque em **Cadastrar**, preencha seus dados (nome, e-mail, senha), confirme o e-mail e registe o negócio. Entra logo, com **14 dias de teste grátis** — sem esperar aprovação. O **primeiro passo é registar a sua loja**: os produtos, as vendas e o caixa ficam guardados nela, por isso a app só abre depois. Para continuar depois do teste, contrate um plano em **Lojas → Contratar plano** (a equipa Tareqo confirma a activação após o pagamento).
 
 > **Esqueceu a senha?** Toque em **"Esqueceu sua senha?"** na tela de entrada e siga o link enviado para o seu e-mail.
 

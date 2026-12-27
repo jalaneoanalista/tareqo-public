@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-cD4(d,e){var x=0,w=A.k(y.a),v,u,t,s,r,q,p,o,n,m,l,k,j
-var $async$cD4=A.f(function(f,g){if(f===1)return A.h(g,w)
+cDi(d,e){var x=0,w=A.k(y.a),v,u,t,s,r,q,p,o,n,m,l,k,j
+var $async$cDi=A.f(function(f,g){if(f===1)return A.h(g,w)
 for(;;)switch(x){case 0:k=b.G
 j=k.document.getElementById("tareqo-receipt")
 if(j!=null)j.remove()
@@ -18,14 +18,14 @@ r.textContent="@page{size:"+j+"mm auto;margin:3mm}body{margin:0;color:#000;font:
 s.head.append(r)
 for(k=d.length,q=0;q<d.length;d.length===k||(0,A.F)(d),++q){p=d[q]
 j=p.a
-if(j===B.Ex){j=s.body
+if(j===B.Ey){j=s.body
 j.toString
 j.append(s.createElement("hr"))
 continue}o=s.createElement("p")
-A:{if(B.Eu===j){j="c b l"
-break A}if(B.Ev===j){j="c b"
-break A}if(B.Ew===j){j="c"
-break A}if(B.wQ===j){j="b l"
+A:{if(B.Ev===j){j="c b l"
+break A}if(B.Ew===j){j="c b"
+break A}if(B.Ex===j){j="c"
+break A}if(B.wR===j){j="b l"
 break A}j=""
 break A}o.className=j
 j=p.c
@@ -39,10 +39,11 @@ v=!0
 x=1
 break
 case 1:return A.i(v,w)}})
-return A.j($async$cD4,w)}}
+return A.j($async$cDi,w)}}
 A=c[0]
 B=c[2]
 C=a.updateHolder(c[3],C)
 var z=a.updateTypes([])
 var y={a:A.a7("G")}};
-(a=>{a["wRburGW3p+DY6VZeO9KC9Pc8xV8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["rCbfl0nggXtc9OPDTucPutj5Ks0="]=a.current})($__dart_deferred_initializers__);
+//# sourceMappingURL=main.dart.js_1.part.js.map

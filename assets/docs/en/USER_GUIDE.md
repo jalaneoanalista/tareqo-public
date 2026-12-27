@@ -12,7 +12,7 @@ A simple and complete guide to using your day-to-day management system: stock, s
 2. Type your **e-mail** and **password**.
 3. Tap **Sign in**.
 
-> **First time?** Tap **Sign up**, fill in your details (name, e-mail, password), confirm your e-mail and register your business. You're in straight away with a **14-day free trial** — no approval needed. To continue after the trial, choose a plan in **Stores → Choose a plan** (the Tareqo team confirms the activation after payment).
+> **First time?** Tap **Sign up**, fill in your details (name, e-mail, password), confirm your e-mail and register your business. You're in straight away with a **14-day free trial** — no approval needed. The **first step is to register your store**: products, sales and cash are kept in it, so the app only opens after that. To continue after the trial, choose a plan in **Stores → Choose a plan** (the Tareqo team confirms the activation after payment).
 
 > **Forgot your password?** Tap **"Forgot password?"** on the sign-in screen and follow the link sent to your e-mail.
 
