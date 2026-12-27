@@ -3,7 +3,10 @@
 // - Lead: clique num botão de demonstração/preços no WhatsApp (objectivo principal);
 // - Contact: clique no apoio pelo WhatsApp;
 // - Download (personalizado): APK Android ou instalador Windows;
-// - OpenWebApp (personalizado): abrir a versão web em app.tareqo.com.
+// - OpenWebApp (personalizado): abrir a versão web em app.tareqo.com;
+// - CriarConta (personalizado): clique em criar conta, com o bloco da página;
+// - DemoIniciada, DemoConcluida, CalculadoraUsada (personalizados): só o
+//   facto de terem sido usadas, nunca os valores.
 //
 // Usa delegação de eventos: funciona em todas as páginas e em links futuros.
 (() => {
@@ -32,6 +35,11 @@
       track('trackCustom', 'Download', { platform: 'windows' });
     } else if (href.includes('app.tareqo.com')) {
       track('trackCustom', 'OpenWebApp');
+      if (href.endsWith('/criar-conta')) {
+        track('trackCustom', 'CriarConta', { bloco: link.dataset.bloco || 'outro' });
+      }
     }
   });
+
+  document.addEventListener('tareqo:demo', (event) => track('trackCustom', event.detail));
 })();

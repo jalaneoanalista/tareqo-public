@@ -3,22 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FFFFFF">
-  <meta name="description" content="Use a Tareqo no navegador ou descarregue para Android e Windows. A versão para iPhone estará disponível em breve.">
-  <title>Downloads — Tareqo</title>
+  <title>Descarregar o Tareqo para Android e Windows</title>
+  <meta name="description" content="Instale o Tareqo no telemóvel Android ou no computador da loja, ou abra-o no navegador. Passos simples para instalar e actualizar.">
+  <meta name="theme-color" content="#fbfbfd">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://www.tareqo.com/downloads.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Descarregar o Tareqo">
+  <meta property="og:description" content="Para Android, Windows e Web. 14 dias grátis, sem cartão.">
+  <meta property="og:url" content="https://www.tareqo.com/downloads.html">
+  <meta property="og:image" content="https://www.tareqo.com/assets/partilha.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/Inter-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
   <style>
-    @font-face { font-family: Inter; src: url('assets/Inter-Variable-latin.woff2') format('woff2'), url('assets/Inter-Variable.ttf') format('truetype'); font-style: normal; font-weight: 100 900; font-display: swap; }
-    :root { --ink:#0A0E15; --secondary:#4E576A; --paper:#fff; --canvas:#F0F1F5; --line:#E0E4EB; --width:1000px; }
-    *,*::before,*::after{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-    a{color:inherit;text-decoration:none} a:focus-visible{outline:2px solid currentColor;outline-offset:5px} .container{width:min(var(--width),calc(100% - 40px));margin:auto}
-    header{border-bottom:1px solid var(--line)} .header{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px}.brand img{width:40px;height:40px}.wordmark{font-size:14px;font-weight:600;letter-spacing:.24em}.back{font-size:14px;color:var(--secondary)}
-    main{padding:88px 0 110px}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:12px;color:var(--secondary)}h1{margin:16px 0 0;font-size:clamp(42px,7vw,68px);line-height:1.06;letter-spacing:-.06em;font-weight:600}.intro{max-width:560px;color:var(--secondary);font-size:18px;margin:22px 0 0}
-    .version-note{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:24px 0 0;color:var(--secondary);font-size:13px}.version-note strong{color:var(--ink);font-weight:600}.build-number{padding:3px 9px;border:1px solid var(--line);border-radius:999px;font-size:11px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:48px}.card{border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;min-height:260px}.platform{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--secondary);text-transform:uppercase;letter-spacing:.12em}.platform img{width:15px;height:15px;display:block;object-fit:contain;opacity:.85}.card h2{font-size:23px;letter-spacing:-.04em;margin:12px 0 8px}.card p{font-size:14px;color:var(--secondary);margin:0 0 24px}.button{margin-top:auto;min-height:48px;padding:12px 18px;background:var(--ink);color:white;border-radius:999px;text-align:center;font-size:14px;font-weight:500}.button:hover{background:#212631}.soon{background:var(--canvas);color:var(--secondary);cursor:default}.note{margin-top:26px;font-size:13px;color:var(--secondary)}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--secondary);font-size:12px}.footer{display:flex;justify-content:space-between;gap:16px}
-    @media(max-width:700px){main{padding:64px 0 76px}.grid{grid-template-columns:1fr;margin-top:34px}.card{min-height:220px}.intro{font-size:16px}.footer{flex-direction:column}}
+    .dl{padding:64px 0 112px}
+    .dl h1{font-size:clamp(38px,5.5vw,64px)}
+    .dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+    .dl-card{display:flex;flex-direction:column;align-items:flex-start;padding:30px;border-radius:28px;background:#e4e7ed}
+    .dl-card h2{margin-top:22px;color:var(--ink);font-size:24px;font-weight:650;letter-spacing:-.03em}
+    .dl-card p{margin:6px 0 26px;color:var(--body)}
+    .dl-card .btn{margin-top:auto;width:100%}
+    .how{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:88px}
+    .how h2{color:var(--ink);font-size:28px;font-weight:650;letter-spacing:-.035em}
+    .how ol{display:grid;gap:20px;margin-top:24px}
+    .how li{display:grid;grid-template-columns:40px 1fr;gap:4px 16px}
+    .how li p{padding-top:7px;color:var(--text)}
+    .dl-note{max-width:680px;margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--body)}
+    .dl-note a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+    @media (max-width:920px){.dl-grid,.how{grid-template-columns:1fr}.how{gap:48px;margin-top:64px}}
+    @media (max-width:700px){.dl{padding:36px 0 80px}.dl-grid{gap:12px;margin-top:32px}}
   </style>
   <!-- Meta Pixel: Tareqo Website -->
   <script>
@@ -30,25 +45,55 @@
   fbq('init','1004650972358787');
   fbq('track','PageView');
   </script>
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1004650972358787&ev=PageView&noscript=1"/></noscript>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=1004650972358787&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
-  <header><div class="container header"><a class="brand" href="index.html" aria-label="Tareqo — página inicial"><img src="assets/favicon.svg" alt=""><span class="wordmark">TAREQO</span></a><a class="back" href="index.html">Voltar à página inicial</a></div></header>
-  <main class="container">
-    <p class="eyebrow">Instale a Tareqo</p>
-    <h1>Downloads</h1>
-    <p class="intro">Abra a Tareqo no navegador ou instale no seu dispositivo. Use sempre a versão mais recente publicada pela equipa Tareqo.</p>
-    <p class="version-note" data-release-version aria-live="polite">Versão atual para Android e Windows: <strong data-version-label>v2.14.0+54</strong><span class="build-number" data-build-label>Build 54</span></p>
-    <section class="grid" aria-label="Aplicações disponíveis">
-      <article class="card"><span class="platform"><img src="assets/brand-web.svg" alt="" width="15" height="15" loading="lazy" decoding="async">Web</span><h2>No navegador</h2><p>Use a Tareqo sem instalar nada. Funciona em computador, tablet e telemóvel.</p><a class="button" href="https://app.tareqo.com/" aria-label="Abrir a versão web da Tareqo no navegador">Abrir versão web</a></article>
-      <article class="card"><span class="platform"><img src="assets/brand-android.svg" alt="" width="15" height="15" loading="lazy" decoding="async">Android</span><h2>Telemóvel ou tablet</h2><p>Descarregue o ficheiro APK e abra-o no dispositivo Android para instalar.</p><a class="button" href="/baixar/android" aria-label="Descarregar APK da versão mais recente da Tareqo para Android">Descarregar APK</a></article>
-      <article class="card"><span class="platform"><img src="assets/brand-windows.svg" alt="" width="15" height="15" loading="lazy" decoding="async">Windows</span><h2>Computador</h2><p>Descarregue o instalador e abra-o no computador para instalar.</p><a class="button" href="/baixar/windows" aria-label="Descarregar aplicação da versão mais recente da Tareqo para Windows">Descarregar para Windows</a></article>
-      <article class="card"><span class="platform"><img src="assets/brand-apple.svg" alt="" width="15" height="15" loading="lazy" decoding="async">iPhone e iPad</span><h2>iOS</h2><p>A versão para iOS estará disponível em breve. Estamos a preparar a distribuição.</p><span class="button soon" aria-label="Versão iOS em breve">Disponível em breve</span></article>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+  <header class="nav scrolled">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/" aria-label="Tareqo, página inicial"><img src="assets/favicon.svg" width="28" height="28" alt=""><span>TAREQO</span></a>
+      <nav class="nav-links" aria-label="Navegação principal"><a href="/#funcionalidades">O que faz</a><a href="/#precos">Preços</a><a class="nav-keep" href="https://app.tareqo.com/">Entrar</a></nav>
+      <a class="btn btn-sm btn-ink" data-bloco="downloads" href="https://app.tareqo.com/#/criar-conta">Criar conta</a>
+    </div>
+  </header>
+  <main class="dl wrap" id="conteudo" tabindex="-1">
+    <h1 class="display">Instale o Tareqo.</h1>
+    <p class="section-sub">A mesma conta em todos os aparelhos. Para vender sem internet, use a app para Android ou Windows.</p>
+    <p class="app-version" data-release-version>Versão <strong data-version-label>v2.14.0+54</strong> <span data-build-label>Build 54</span></p>
+    <section class="dl-grid" aria-label="Onde instalar">
+      <article class="dl-card"><img src="assets/brand-android.svg" alt="" width="28" height="28"><h2>Android</h2><p>Telemóvel ou tablet. Cerca de 106 MB: use Wi-Fi, se puder.</p><a class="btn btn-ink" href="/baixar/android">Descarregar para Android</a></article>
+      <article class="dl-card"><img src="assets/brand-windows.svg" alt="" width="28" height="28"><h2>Windows</h2><p>O computador da loja. Cerca de 18 MB.</p><a class="btn btn-ink" href="/baixar/windows">Descarregar para Windows</a></article>
+      <article class="dl-card"><img src="assets/brand-web.svg" alt="" width="28" height="28"><h2>Web</h2><p>Sem instalar nada, em qualquer navegador, também no iPhone. Precisa de internet.</p><a class="btn btn-ink" href="https://app.tareqo.com/">Abrir no navegador</a></article>
     </section>
-    <p class="note">A versão web abre diretamente no navegador. Em Android e Windows, o download começa assim que toca no botão. Para actualizar, instale por cima da versão que já tem, sem a desinstalar. Se tiver dificuldade, contacte a nossa equipa pelo WhatsApp.</p>
+    <div class="how">
+      <section aria-labelledby="how-android">
+        <h2 id="how-android">No Android</h2>
+        <ol>
+          <li><span class="step-n" aria-hidden="true">1</span><p>Toque em <strong>Descarregar</strong>. Se o navegador perguntar, confirme que quer guardar o ficheiro.</p></li>
+          <li><span class="step-n" aria-hidden="true">2</span><p>Abra o ficheiro <strong>tareqo-android.apk</strong> nas notificações ou em Transferências.</p></li>
+          <li><span class="step-n" aria-hidden="true">3</span><p>O telemóvel pede autorização porque a app não vem da Play Store. Toque em <strong>Definições</strong>, permita esta origem, volte atrás e toque em <strong>Instalar</strong>.</p></li>
+        </ol>
+      </section>
+      <section aria-labelledby="how-windows">
+        <h2 id="how-windows">No Windows</h2>
+        <ol>
+          <li><span class="step-n" aria-hidden="true">1</span><p>Clique em <strong>Descarregar</strong> e abra o ficheiro <strong>TAREQO_SETUP.exe</strong>.</p></li>
+          <li><span class="step-n" aria-hidden="true">2</span><p>Se o Windows mostrar um aviso, confirme que o ficheiro veio de tareqo.com. Clique em <strong>Mais informações</strong> e em <strong>Executar mesmo assim</strong>.</p></li>
+          <li><span class="step-n" aria-hidden="true">3</span><p>Siga os passos do instalador e entre com a sua conta.</p></li>
+        </ol>
+      </section>
+    </div>
+    <p class="dl-note"><strong>Já tem o Tareqo?</strong> Instale por cima, sem desinstalar. Os seus dados ficam. Descarregue sempre daqui. Se tiver dificuldade, <a class="whatsapp-link" data-message="support" href="https://wa.me/258846606062" target="_blank" rel="noopener noreferrer">fale connosco pelo WhatsApp</a>. A app para iPhone está em preparação.</p>
   </main>
-  <footer><div class="container footer"><span class="wordmark">TAREQO</span><span>Gestão simples para o seu negócio. · <a href="privacidade.html" style="text-decoration:underline;text-underline-offset:3px">Política de privacidade</a></span></div></footer>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="/" aria-label="Tareqo, página inicial"><img src="assets/favicon.svg" width="22" height="22" alt=""><span>TAREQO</span></a>
+      <nav aria-label="Rodapé"><a href="/">Início</a><a href="/#precos">Preços</a><a href="privacidade.html">Privacidade</a></nav>
+      <p>Gestão simples para negócios em Moçambique.</p>
+    </div>
+  </footer>
+  <script src="pagina.js" defer></script>
   <script src="download.js" defer></script>
   <script src="analytics.js" defer></script>
   <script src="version.js" defer></script>

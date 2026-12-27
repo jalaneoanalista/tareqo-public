@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /callback/
+Disallow: /previews/
+
+Sitemap: https://www.tareqo.com/sitemap.xml
