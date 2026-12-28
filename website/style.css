@@ -370,6 +370,83 @@ button{font:inherit;color:inherit;cursor:pointer}
   .btn-sm{padding-inline:12px}
   .dl-card .btn{padding-inline:10px}
 }
+/* Movimento (ver motion.js). Sem a classe "mov", nada disto se aplica. */
+.mov .hero-copy>*{animation:sobe .8s var(--ease) backwards}
+.mov .hero-copy>:nth-child(2){animation-delay:.07s}
+.mov .hero-copy>:nth-child(3){animation-delay:.14s}
+.mov .hero-copy>:nth-child(4){animation-delay:.21s}
+.mov .hero-copy>:nth-child(5){animation-delay:.28s}
+@keyframes sobe{from{transform:translateY(28px)}}
+.mov .demo-body{perspective:1100px}
+.mov .hero .phone{animation:ergue 1.3s var(--ease) backwards;box-shadow:0 30px 50px -30px rgb(10 14 21 / 45%)}
+@keyframes ergue{from{transform:translateY(40px) rotateX(26deg) rotateY(-16deg) scale(.94)}}
+.mov .demo-results>div{animation:chega .7s var(--ease) backwards;box-shadow:0 18px 30px -24px rgb(10 14 21 / 45%)}
+.mov .demo-results>div:nth-child(2){animation-delay:.12s}
+.mov .demo-results>div:nth-child(3){animation-delay:.24s}
+.mov .demo-results>.mudou{animation:mudou 1.4s var(--ease)}
+@keyframes chega{from{opacity:0;transform:translateX(24px) scale(.92)}}
+.voa{position:fixed;z-index:60;padding:8px 14px;border-radius:999px;background:var(--ink);box-shadow:0 0 0 2px #fff;color:#fff;font-size:15px;font-weight:600;white-space:nowrap;pointer-events:none;font-variant-numeric:tabular-nums}
+
+.entra{opacity:0;transform:translateY(36px);transition:opacity .7s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0) * 90ms)}
+.entra.visto{opacity:1;transform:none}
+.compare-before.entra{transform:perspective(900px) translateZ(60px) rotateY(10deg)}
+.compare-before.entra.visto{transform:scale(.97)}
+.compare-after.entra{transform:perspective(900px) translateZ(-160px) rotateY(-14deg)}
+.compare-after.entra.visto{transform:none;box-shadow:0 34px 50px -34px rgb(10 14 21 / 60%)}
+.compare-after.entra li::before{transform:scale(0);transition:transform .35s var(--ease)}
+.compare-after.entra.visto li::before{transform:none}
+.compare-after.entra li:nth-child(1)::before{transition-delay:.45s}
+.compare-after.entra li:nth-child(2)::before{transition-delay:.6s}
+.compare-after.entra li:nth-child(3)::before{transition-delay:.75s}
+.compare-after.entra li:nth-child(4)::before{transition-delay:.9s}
+
+.mov .offline-steps li{position:relative;border-top-color:rgb(255 255 255 / 14%);opacity:calc(.35 + var(--t,0) * .65);transform:translateY(calc((1 - var(--t,0)) * 14px))}
+.mov .offline-steps li::before{position:absolute;top:-1px;left:0;width:100%;height:2px;content:"";background:#fff;transform:scaleX(var(--t,0));transform-origin:left}
+.mov .desk{transform:perspective(1400px) rotateX(calc(var(--lift,0) * 28deg)) scale(calc(1 - var(--lift,0) * .08));transform-origin:50% 100%;box-shadow:0 50px 70px -50px rgb(10 14 21 / 55%)}
+.mov .final-bg{transform:scale(calc(1 + var(--zoom,0) * .16))}
+.mov .com-escolha .plan-price strong{display:inline-block;animation:roda .45s var(--ease)}
+@keyframes roda{from{opacity:0;transform:translateY(.45em) rotateX(-60deg)}}
+.mov .faq-list details[open] p{animation:abre .35s var(--ease)}
+@keyframes abre{from{opacity:0;transform:translateY(-8px)}}
+
+/* Palco de "O que faz": cenas sobrepostas num ecrã fixo e escuro. */
+.palco-on{padding-bottom:0;background:var(--ink)}
+.palco-on>.wrap>.display{color:#fff;text-align:center}
+.palco-on .palco{height:calc(100svh - 60px + var(--cenas,4) * 85svh)}
+.palco-on .palco-fixo{position:sticky;top:60px;display:flex;flex-direction:column;align-items:center;height:calc(100svh - 60px);padding:20px 0 14px}
+.palco-on .tabs{flex:none;margin-top:0;background:rgb(255 255 255 / 10%)}
+.palco-on .tabs button{color:#c9ced8}
+.palco-on .tabs [aria-selected="true"]{background:#fff;color:var(--ink)}
+.palco-on .panels{display:grid;flex:1;grid-template:minmax(0,1fr)/minmax(0,1fr);width:100%;min-height:0;margin-top:20px}
+.palco-on .panel{display:grid;grid-area:1/1;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr);gap:56px;min-height:0;margin:0;padding:0;overflow:visible;background:none;perspective:1400px}
+.palco-on .panel-copy{position:relative;z-index:1;align-self:center;padding:0}
+.palco-on .panel h3{color:#fff}
+.palco-on .panel-copy>p{color:#c9ced8}
+.palco-on .ticks li{color:#fff}
+.palco-on .ticks li::before{filter:invert(1)}
+.palco-on .phone-shot{align-self:center;justify-self:center;width:auto;height:min(100%,660px);max-height:none;aspect-ratio:658/1439;padding:9px;overflow:visible;border-radius:46px;box-shadow:0 0 0 1px rgb(255 255 255 / 22%),9px 0 0 -1px #2b313d,0 40px 60px -30px #000;will-change:transform}
+.palco-on .phone-shot img{width:100%;height:100%;border-radius:38px;object-fit:cover;object-position:top}
+.palco-on .caption{flex:none;margin-top:10px;color:#9aa1ad}
+.palco-on :focus-visible{outline-color:#fff}
+
+@media (max-width:700px){
+  .palco-on .palco-fixo{padding:10px 0 78px}
+  .palco-on .tabs{flex-wrap:nowrap;width:100%;margin-top:0}
+  .palco-on .panels{margin-top:12px}
+  .palco-on .panel{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:12px;margin:0;padding:0}
+  .palco-on .phone-shot{grid-row:1;border-radius:30px;padding:6px}
+  .palco-on .phone-shot img{border-radius:25px}
+  .palco-on .panel-copy{grid-row:2;align-self:start;min-height:13.5em;text-align:center}
+  .palco-on .panel h3{font-size:21px}
+  .palco-on .panel-copy>p{margin-top:8px;font-size:14px;line-height:1.45}
+  .palco-on .ticks{gap:3px;margin-top:8px;text-align:left}
+  .palco-on .ticks li{font-size:13px;line-height:1.4}
+  .palco-on .caption{display:none}
+}
+@media (max-width:700px) and (max-height:740px){
+  .palco-on .ticks{display:none}
+  .palco-on .panel-copy{min-height:8.5em}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}

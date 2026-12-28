@@ -90,8 +90,12 @@
     const value = total();
     if (value === 0) return;
     sales += 1;
+    const motion = window.tareqoMotion;
+    const origin = $('total').getBoundingClientRect();
+    const old = { received, credit };
     // O stock à vista passa a ser o do primeiro produto vendido.
     shown = cart.findIndex((q) => q > 0);
+    old.stock = products[shown].stock;
     products.forEach((p, i) => { p.stock -= cart[i]; });
     let note;
     if (method === 'fiado') {
@@ -110,6 +114,13 @@
     render();
     pulse(method === 'fiado' ? 'fiado' : 'recebido');
     pulse('stock');
+    if (motion) {
+      const key = method === 'fiado' ? 'fiado' : 'recebido';
+      motion.fly(origin, root.querySelector(`[data-r="${key}"]`), money(value));
+      motion.count($('recebido'), old.received, received, money);
+      motion.count($('fiado'), old.credit, credit, money);
+      motion.count($('stock'), old.stock, products[shown].stock, (n) => `${n} un.`);
+    }
     $('feito-titulo').textContent = method === 'fiado' ? 'Fiado registado' : 'Venda concluída';
     $('feito-total').textContent = money(value);
     $('feito-nota').textContent = note;

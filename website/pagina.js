@@ -20,6 +20,12 @@
   if (list) {
     const tabs = [...list.querySelectorAll('[role="tab"]')];
     const select = (tab, focus) => {
+      // No palco (motion.js), o separador leva o scroll até à cena.
+      if (window.tareqoMotion && window.tareqoMotion.stage) {
+        window.tareqoMotion.go(tabs.indexOf(tab));
+        if (focus) tab.focus({ preventScroll: true });
+        return;
+      }
       tabs.forEach((t) => {
         const on = t === tab;
         const panel = document.getElementById(t.getAttribute('aria-controls'));

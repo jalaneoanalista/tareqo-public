@@ -24,6 +24,10 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/Inter-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script>
+  // Movimento só onde não atrapalha: ver motion.js.
+  (function(d,n){var c=n.connection;if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!(c&&c.saveData)&&!(n.deviceMemory<=2))d.className='mov'})(document.documentElement,navigator);
+  </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"SoftwareApplication","name":"Tareqo","url":"https://www.tareqo.com/","applicationCategory":"BusinessApplication","operatingSystem":"Android, Windows, Web","inLanguage":["pt","en","fr"],
@@ -157,6 +161,9 @@
     <section class="section features" id="funcionalidades" aria-labelledby="f-title">
       <div class="wrap">
         <h2 id="f-title" class="display display-sm">A loja inteira, no bolso.</h2>
+      </div>
+      <div class="palco" data-palco>
+      <div class="wrap palco-fixo">
         <div class="tabs" role="tablist" aria-labelledby="f-title" hidden>
           <button type="button" role="tab" id="t-vendas" aria-controls="p-vendas" aria-selected="true">Vendas</button>
           <button type="button" role="tab" id="t-stock" aria-controls="p-stock" aria-selected="false" tabindex="-1">Stock</button>
@@ -214,6 +221,7 @@
           </div>
         </div>
         <p class="caption">Ecrãs reais do Tareqo. Dados de demonstração.</p>
+      </div>
       </div>
     </section>
 
@@ -428,6 +436,7 @@
   </div>
 
   <script src="pagina.js" defer></script>
+  <script src="motion.js" defer></script>
   <script src="demo.js" defer></script>
   <script src="calculadora.js" defer></script>
   <script src="download.js" defer></script>
